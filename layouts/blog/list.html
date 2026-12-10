@@ -1,0 +1,49 @@
+{{ define "main" }}
+
+<div class="section">
+  <div class="container" style="max-width: 720px;">
+
+    <h1>{{ .Title }}</h1>
+
+    {{ with .Content }}
+      <div>{{ . }}</div>
+    {{ end }}
+
+    {{ with .Translations }}
+      <nav aria-label="{{ if eq $.Language.Lang "en" }}Available languages{{ else }}Langues disponibles{{ end }}">
+        {{ range . }}
+          <a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">
+            {{ .Language.LanguageName }}
+          </a>
+        {{ end }}
+      </nav>
+    {{ end }}
+
+    <section>
+      <h2>{{ if eq .Language.Lang "en" }}Latest articles{{ else }}Derniers articles{{ end }}</h2>
+
+      {{ range .RegularPages.ByDate.Reverse }}
+        <article>
+          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+
+          {{ if not .Date.IsZero }}
+            <p>
+              <time datetime="{{ .Date.Format "2006-01-02" }}">
+                {{ .Date.Format "2006-01-02" }}
+              </time>
+            </p>
+          {{ end }}
+
+          {{ with .Description }}
+            <p>{{ . }}</p>
+          {{ end }}
+        </article>
+      {{ else }}
+        <p>{{ if eq .Language.Lang "en" }}Articles coming soon.{{ else }}Les articles arrivent bientôt.{{ end }}</p>
+      {{ end }}
+    </section>
+
+  </div>
+</div>
+
+{{ end }}

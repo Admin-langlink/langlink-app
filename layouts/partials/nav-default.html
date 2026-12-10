@@ -1,18 +1,42 @@
-<nav class="nav" aria-label="Navigation principale">
+{{ $isEn := eq .Language.Lang "en" }}
+
+<nav class="nav" aria-label="{{ if $isEn }}Main navigation{{ else }}Navigation principale{{ end }}">
   <div class="container">
     <div class="nav__inner">
 
-      <a href="/" class="nav__logo">Langlink</a>
+      <a href="/" class="nav__logo"
+         {{ if $isEn }}hreflang="fr" aria-label="Langlink — French homepage"{{ end }}>
+        Langlink
+      </a>
 
       <ul class="nav__links">
-        <li><a href="/a-propos/">À propos</a></li>
-        <li><a href="/application/">L'application</a></li>
-        <li><a href="/ressources/">Ressources</a></li>
-        <li><a href="/contact/">Contact</a></li>
+        <li>
+          <a href="/a-propos/" hreflang="fr">
+            {{ if $isEn }}About (FR){{ else }}À propos{{ end }}
+          </a>
+        </li>
+        <li>
+          <a href="/application/" hreflang="fr">
+            {{ if $isEn }}The application (FR){{ else }}L'application{{ end }}
+          </a>
+        </li>
+        <li>
+          <a href="/ressources/" hreflang="fr">
+            {{ if $isEn }}Resources (FR){{ else }}Ressources{{ end }}
+          </a>
+        </li>
+        <li>
+          <a href="{{ if $isEn }}/en/blog/{{ else }}/blog/{{ end }}">Blog</a>
+        </li>
+        <li>
+          <a href="/contact/" hreflang="fr">
+            {{ if $isEn }}Contact (FR){{ else }}Contact{{ end }}
+          </a>
+        </li>
       </ul>
 
-      <a href="/classroom/" class="nav__cta" style="background:#185FA5;">
-        Espace enseignants
+      <a href="/classroom/" hreflang="fr" class="nav__cta" style="background:#185FA5;">
+        {{ if $isEn }}For teachers (FR){{ else }}Espace enseignants{{ end }}
       </a>
 
     </div>

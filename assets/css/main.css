@@ -509,3 +509,40 @@ button.btn {
     text-align:     center;
   }
 }
+/* Blog : confort de lecture des articles */
+.blog-article-content {
+  line-height: 1.75;
+}
+
+.blog-article-content p {
+  margin-bottom: 1.4rem;
+}
+
+.blog-article-content h2 {
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+  line-height: 1.3;
+}
+
+.blog-article-content h3 {
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  line-height: 1.3;
+}
+
+.blog-article-content ul,
+.blog-article-content ol {
+  margin-bottom: 1.75rem;
+  padding-left: 1.5rem;
+}
+
+.blog-article-content li {
+  margin-bottom: 0.6rem;
+}
+
+.blog-article-content img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 2rem auto;
+}

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 662" width="320" height="662" role="img" aria-labelledby="titre desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="titre">Choisir une application : 5 questions utiles</title>
+  <desc id="desc">Grille de cinq questions à se poser avant de choisir une application d’apprentissage des langues, présentée en liste verticale de cartes numérotées de 1 à 5, sans classement, sans marque d’application et sans logo. Question 1, niveau : le contenu correspond-il à ce que je sais déjà ? Question 2, pratique : puis-je produire mes propres phrases, à l’écrit ou à l’oral ? Question 3, retour : est-ce que je comprends mes erreurs et comment les corriger ? Question 4, progression : puis-je observer mes progrès par rapport à mon objectif ? Question 5, prix et confiance : les conditions d’essai, de paiement et de résiliation sont-elles claires ? Ces critères sont à adapter à votre objectif : les bons critères dépendent de votre objectif et de votre façon d’apprendre. Il ne s’agit pas d’un score scientifique validé, et la grille ne décrit pas les fonctionnalités de Langlink. Aucune réponse unique n’est présentée comme adaptée à tous les apprenants.</desc>
+  <rect width="320" height="662" fill="#FFFFFF"/>
+
+  <text x="16" y="28" font-size="9" font-weight="600" letter-spacing="1.1" fill="#6B7280">GUIDE · CHOISIR UNE APPLICATION</text>
+
+  <text x="16" y="52" font-size="14.5" font-weight="600" fill="#1A1A2E">« Choisir une application :</text>
+  <text x="16" y="70" font-size="14.5" font-weight="600" fill="#1A1A2E">5 questions utiles »</text>
+
+  <text x="16" y="90" font-size="11.5" fill="#6B7280">Des critères à adapter à votre objectif</text>
+
+  <line x1="16" y1="102" x2="304" y2="102" stroke="#E5E7EB" stroke-width="1"/>
+
+  <text x="16" y="120" font-size="10.2" fill="#4B5563">Grille de questions, sans classement ni score validé.</text>
+  <text x="16" y="136" font-size="10.2" fill="#4B5563">Elle ne décrit pas les fonctionnalités de Langlink.</text>
+
+  <rect x="16" y="152" width="288" height="74" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <circle cx="42" cy="176" r="11" fill="#185FA5"/>
+  <text x="42" y="180" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="62" y="180" font-size="12.5" font-weight="600" fill="#1A1A2E">Niveau</text>
+  <text x="62" y="199" font-size="10.8" fill="#4B5563">Le contenu correspond-il à ce que</text>
+  <text x="62" y="213" font-size="10.8" fill="#4B5563">je sais déjà ?</text>
+
+  <rect x="16" y="240" width="288" height="74" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <circle cx="42" cy="264" r="11" fill="#185FA5"/>
+  <text x="42" y="268" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="62" y="268" font-size="12.5" font-weight="600" fill="#1A1A2E">Pratique</text>
+  <text x="62" y="287" font-size="10.8" fill="#4B5563">Puis-je produire mes propres</text>
+  <text x="62" y="301" font-size="10.8" fill="#4B5563">phrases, à l’écrit ou à l’oral ?</text>
+
+  <rect x="16" y="328" width="288" height="74" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <circle cx="42" cy="352" r="11" fill="#185FA5"/>
+  <text x="42" y="356" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="62" y="356" font-size="12.5" font-weight="600" fill="#1A1A2E">Retour</text>
+  <text x="62" y="375" font-size="10.8" fill="#4B5563">Est-ce que je comprends mes</text>
+  <text x="62" y="389" font-size="10.8" fill="#4B5563">erreurs et comment les corriger ?</text>
+
+  <rect x="16" y="416" width="288" height="74" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <circle cx="42" cy="440" r="11" fill="#185FA5"/>
+  <text x="42" y="444" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="62" y="444" font-size="12.5" font-weight="600" fill="#1A1A2E">Progression</text>
+  <text x="62" y="463" font-size="10.8" fill="#4B5563">Puis-je observer mes progrès par</text>
+  <text x="62" y="477" font-size="10.8" fill="#4B5563">rapport à mon objectif ?</text>
+
+  <rect x="16" y="504" width="288" height="74" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <circle cx="42" cy="528" r="11" fill="#185FA5"/>
+  <text x="42" y="532" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="62" y="532" font-size="12.5" font-weight="600" fill="#1A1A2E">Prix et confiance</text>
+  <text x="62" y="551" font-size="10.8" fill="#4B5563">Les conditions d’essai, de paiement</text>
+  <text x="62" y="565" font-size="10.8" fill="#4B5563">et de résiliation sont-elles claires ?</text>
+
+  <rect x="16" y="594" width="288" height="52" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <text x="28" y="614" font-size="10.2" fill="#4B5563">Les bons critères dépendent de votre</text>
+  <text x="28" y="629" font-size="10.2" fill="#4B5563">objectif et de votre façon d’apprendre.</text>
+</svg>

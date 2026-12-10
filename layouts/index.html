@@ -1,4 +1,19 @@
 {{ define "main" }}
+{{ if eq .Language.Lang "en" }}
+
+<section class="hero section">
+  <div class="container">
+    <h1 class="hero__title">Speak the language. Understand the culture. Meet the person.</h1>
+    <p class="hero__subtitle">
+      Langlink brings learners together through shared cultural projects.
+      Explore ideas for learning and teaching languages on our blog.
+    </p>
+    <p><a href="/en/blog/">Explore the Langlink blog →</a></p>
+    <p><a href="/" hreflang="fr">Visit the French website →</a></p>
+  </div>
+</section>
+
+{{ else }}
 
 <section class="hero section">
   <div class="container">
@@ -66,4 +81,5 @@
   </ul>
 </div>*/}}
 
+{{ end }}
 {{ end }}

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 572" width="320" height="572" role="img" aria-labelledby="titre desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="titre">Quelles difficultés d’apprentissage sont mentionnées ?</title>
+  <desc id="desc">Graphique en barres horizontales classées de la valeur la plus élevée à la plus faible, sur une échelle linéaire unique de 0 à 4 %. Part des avis négatifs analysés qui évoquent chaque thème, parmi 37 606 avis négatifs d’applications de langues notés de 1 à 3 étoiles : répétitif, ennuyeux ou trop facile : 3,4 % ; reconnaissance vocale ou micro défaillants : 2,8 % ; erreurs de contenu ou corrections injustes : 2,3 % ; contenu limité ou niveau plafonné : 1,7 % ; manque d’explications ou de grammaire : 1,5 % ; sentiment de ne rien apprendre : 1,0 %. Il s’agit de mentions détectées dans les avis analysés par codage lexical : ce ne sont ni des taux de difficultés dans la population des apprenants, ni des parts d’un tout, un même avis pouvant relever de plusieurs thèmes. Ces données ne constituent pas un diagnostic de stagnation, et un thème rarement mentionné n’est pas pour autant un thème sans importance.</desc>
+  <rect width="320" height="572" fill="#FFFFFF"/>
+
+  <text x="16" y="28" font-size="9" font-weight="600" letter-spacing="1.1" fill="#6B7280">RÉSULTATS · AVIS NÉGATIFS</text>
+
+  <text x="16" y="52" font-size="14.5" font-weight="600" fill="#1A1A2E">« Quelles difficultés d’apprentissage</text>
+  <text x="16" y="70" font-size="14.5" font-weight="600" fill="#1A1A2E">sont mentionnées ? »</text>
+
+  <text x="16" y="92" font-size="11.5" fill="#6B7280">Part des avis négatifs analysés qui évoquent</text>
+  <text x="16" y="108" font-size="11.5" fill="#6B7280">chaque thème</text>
+
+  <line x1="16" y1="120" x2="304" y2="120" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="16" y="136" font-size="10.5" fill="#4B5563">Base&#160;: 37&#160;606 avis négatifs, notés de 1 à 3 étoiles</text>
+
+  <line x1="16" y1="150" x2="16" y2="436" stroke="#C9CDD3" stroke-width="1"/>
+  <line x1="88" y1="150" x2="88" y2="436" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="160" y1="150" x2="160" y2="436" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="232" y1="150" x2="232" y2="436" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="304" y1="150" x2="304" y2="436" stroke="#EDEFF2" stroke-width="1"/>
+
+  <text x="16" y="160" font-size="11" font-weight="600" fill="#1A1A2E">Répétitif, ennuyeux ou trop facile</text>
+  <rect x="16" y="168" width="244.8" height="18" rx="3" fill="#185FA5"/>
+  <text x="268" y="181" font-size="12" font-weight="600" fill="#1A1A2E">3,4&#160;%</text>
+
+  <text x="16" y="207" font-size="11" font-weight="600" fill="#1A1A2E">Reconnaissance vocale ou micro défaillants</text>
+  <rect x="16" y="215" width="201.6" height="18" rx="3" fill="#185FA5"/>
+  <text x="225" y="228" font-size="12" font-weight="600" fill="#1A1A2E">2,8&#160;%</text>
+
+  <text x="16" y="254" font-size="11" font-weight="600" fill="#1A1A2E">Erreurs de contenu ou corrections injustes</text>
+  <rect x="16" y="262" width="165.6" height="18" rx="3" fill="#185FA5"/>
+  <text x="189" y="275" font-size="12" font-weight="600" fill="#1A1A2E">2,3&#160;%</text>
+
+  <text x="16" y="301" font-size="11" font-weight="600" fill="#1A1A2E">Contenu limité ou niveau plafonné</text>
+  <rect x="16" y="309" width="122.4" height="18" rx="3" fill="#185FA5"/>
+  <text x="146" y="322" font-size="12" font-weight="600" fill="#1A1A2E">1,7&#160;%</text>
+
+  <text x="16" y="348" font-size="11" font-weight="600" fill="#1A1A2E">Manque d’explications ou de grammaire</text>
+  <rect x="16" y="356" width="108" height="18" rx="3" fill="#185FA5"/>
+  <text x="131" y="369" font-size="12" font-weight="600" fill="#1A1A2E">1,5&#160;%</text>
+
+  <text x="16" y="395" font-size="11" font-weight="600" fill="#1A1A2E">Sentiment de ne rien apprendre</text>
+  <rect x="16" y="403" width="72" height="18" rx="3" fill="#185FA5"/>
+  <text x="95" y="416" font-size="12" font-weight="600" fill="#1A1A2E">1,0&#160;%</text>
+
+  <line x1="16" y1="436" x2="304" y2="436" stroke="#C9CDD3" stroke-width="1"/>
+  <text x="16" y="452" font-size="9.5" fill="#6B7280" text-anchor="start">0</text>
+  <text x="88" y="452" font-size="9.5" fill="#6B7280" text-anchor="middle">1</text>
+  <text x="160" y="452" font-size="9.5" fill="#6B7280" text-anchor="middle">2</text>
+  <text x="232" y="452" font-size="9.5" fill="#6B7280" text-anchor="middle">3</text>
+  <text x="304" y="452" font-size="9.5" fill="#6B7280" text-anchor="end">4&#160;%</text>
+
+  <rect x="16" y="468" width="288" height="84" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <text x="28" y="490" font-size="9.8" fill="#4B5563">Analyse Langlink&#160;: 37&#160;606 avis négatifs. Un</text>
+  <text x="28" y="506" font-size="9.8" fill="#4B5563">avis peut relever de plusieurs thèmes&#160;; le</text>
+  <text x="28" y="522" font-size="9.8" fill="#4B5563">repérage lexical ne capte pas toutes les</text>
+  <text x="28" y="538" font-size="9.8" fill="#4B5563">formulations.</text>
+</svg>

@@ -11,6 +11,11 @@ site_url: https://langlink.app
 
 media_folder: /static/images
 public_folder: /images
+i18n:
+  structure: multiple_files
+  locales: [fr, en]
+  default_locale: fr
+  initial_locales: default
 
 collections:
   - name: pages
@@ -135,3 +140,57 @@ collections:
           - { name: subtitle, label: Sous-titre, required: false }
           - { name: description, label: Description pour Google, required: false }
           - { name: body, label: Texte de la page, widget: richtext, required: false }
+  - name: blog-articles
+    label: "Blog — articles"
+    label_singular: "Article"
+    folder: content/blog
+    create: true
+    extension: md
+    slug: "{{title}}"
+    i18n: true
+    fields:
+      - name: title
+        label: Titre de l’article
+        widget: string
+        i18n: true
+
+      - name: description
+        label: Description pour les moteurs de recherche
+        widget: string
+        hint: "Résumez clairement le contenu de la page."
+        i18n: true
+
+      - name: slug
+        label: Slug de l’URL
+        widget: string
+        hint: "Utilisez des minuscules et des tirets, sans espaces."
+        i18n: true
+
+      - name: author
+        label: Auteur
+        widget: string
+        default: "Ivan Alaimo"
+        i18n: duplicate
+
+      - name: date
+        label: Date de publication
+        widget: string
+        hint: "Format AAAA-MM-JJ."
+        i18n: duplicate
+
+      - name: tags
+        label: Sujets
+        widget: list
+        i18n: true
+
+      - name: draft
+        label: Brouillon
+        widget: boolean
+        default: true
+        i18n: true
+
+      - name: body
+        label: Texte de l’article
+        widget: richtext
+        hint: "Structurez le texte avec des titres et indiquez vos sources."
+        i18n: true

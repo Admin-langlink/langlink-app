@@ -1,0 +1,37 @@
+{{ define "main" }}
+
+<div class="section">
+  <div class="container" style="max-width: 720px;">
+
+    <h1>
+      {{ if eq .Data.Plural "tags" }}
+        {{ if eq .Language.Lang "en" }}Topics{{ else }}Sujets{{ end }}
+      {{ else if eq .Data.Plural "categories" }}
+        {{ if eq .Language.Lang "en" }}Categories{{ else }}Catégories{{ end }}
+      {{ else }}
+        {{ .Title }}
+      {{ end }}
+    </h1>
+
+    {{ with .Content }}
+      <div>{{ . }}</div>
+    {{ end }}
+
+    <ul>
+      {{ range .Pages }}
+        <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+      {{ else }}
+        <li>
+          {{ if eq .Language.Lang "en" }}
+            No topics are available yet.
+          {{ else }}
+            Aucun sujet n’est disponible pour le moment.
+          {{ end }}
+        </li>
+      {{ end }}
+    </ul>
+
+  </div>
+</div>
+
+{{ end }}

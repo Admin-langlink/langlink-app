@@ -1,6 +1,7 @@
 baseURL = "https://langlink.app/"
 languageCode = "fr-FR"
 defaultContentLanguage = "fr"
+defaultContentLanguageInSubdir = false
 title = "Langlink"
 
 enableRobotsTXT = true
@@ -78,3 +79,14 @@ enableGitInfo    = false
 [services]
   [services.googleAnalytics]
     ID = "G-HW62RLV6YR"
+
+    [languages]
+  [languages.fr]
+    languageCode = "fr-FR"
+    languageName = "Français"
+    weight = 1
+
+  [languages.en]
+    languageCode = "en"
+    languageName = "English"
+    weight = 2

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 548" width="320" height="548" role="img" aria-labelledby="titre desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="titre">Ce que mentionnent les avis négatifs</title>
+  <desc id="desc">Graphique en barres horizontales classées de la valeur la plus élevée à la plus faible, sur une échelle linéaire unique de 0 à 16 %. Part des avis négatifs analysés qui évoquent chaque thème : bugs, plantages et lenteur : 14,9 % ; prix élevé ou accès payant : 8,7 % ; publicité excessive : 8,3 % ; abonnement, facturation ou remboursement : 7,5 %. Base de calcul : 37 606 avis négatifs d’applications d’apprentissage des langues, notés de 1 à 3 étoiles, publiés entre janvier 2023 et octobre 2026 dans 12 pays européens. Ces pourcentages portent sur les avis négatifs analysés et ne représentent pas la part de tous les utilisateurs. Un même avis pouvant relever de plusieurs thèmes, les catégories ne sont pas les parts d’un total, et la somme des quatre valeurs ne forme pas un ensemble complet. Ces griefs techniques et commerciaux donnent un contexte à l’étude : ils ne mesurent pas directement les causes d’une stagnation dans l’apprentissage.</desc>
+  <rect width="320" height="548" fill="#FFFFFF"/>
+
+  <text x="16" y="28" font-size="9" font-weight="600" letter-spacing="1.1" fill="#6B7280">CONTEXTE · AVIS NÉGATIFS</text>
+
+  <text x="16" y="52" font-size="14.5" font-weight="600" fill="#1A1A2E">« Ce que mentionnent</text>
+  <text x="16" y="70" font-size="14.5" font-weight="600" fill="#1A1A2E">les avis négatifs »</text>
+
+  <text x="16" y="92" font-size="11.5" fill="#6B7280">Part des avis négatifs analysés qui évoquent</text>
+  <text x="16" y="108" font-size="11.5" fill="#6B7280">chaque thème</text>
+
+  <line x1="16" y1="120" x2="304" y2="120" stroke="#E5E7EB" stroke-width="1"/>
+
+  <text x="16" y="138" font-size="10.5" fill="#4B5563">Base&#160;: 37&#160;606 avis négatifs, notés de 1 à 3 étoiles</text>
+  <text x="16" y="154" font-size="10.5" fill="#4B5563">Janvier 2023 – octobre 2026 · 12 pays européens</text>
+
+  <line x1="16" y1="172" x2="16" y2="398" stroke="#C9CDD3" stroke-width="1"/>
+  <line x1="88" y1="172" x2="88" y2="398" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="160" y1="172" x2="160" y2="398" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="232" y1="172" x2="232" y2="398" stroke="#EDEFF2" stroke-width="1"/>
+  <line x1="304" y1="172" x2="304" y2="398" stroke="#EDEFF2" stroke-width="1"/>
+
+  <text x="16" y="172" font-size="11" font-weight="600" fill="#1A1A2E">Bugs, plantages et lenteur</text>
+  <text x="284" y="188" font-size="12" font-weight="700" fill="#1A1A2E" text-anchor="end">14,9&#160;%</text>
+  <rect x="16" y="194" width="268.2" height="18" rx="3" fill="#185FA5"/>
+
+  <text x="16" y="234" font-size="11" font-weight="600" fill="#1A1A2E">Prix élevé ou accès payant</text>
+  <text x="173" y="250" font-size="12" font-weight="700" fill="#1A1A2E" text-anchor="end">8,7&#160;%</text>
+  <rect x="16" y="256" width="156.6" height="18" rx="3" fill="#185FA5"/>
+
+  <text x="16" y="296" font-size="11" font-weight="600" fill="#1A1A2E">Publicité excessive</text>
+  <text x="165" y="312" font-size="12" font-weight="700" fill="#1A1A2E" text-anchor="end">8,3&#160;%</text>
+  <rect x="16" y="318" width="149.4" height="18" rx="3" fill="#185FA5"/>
+
+  <text x="16" y="358" font-size="11" font-weight="600" fill="#1A1A2E">Abonnement, facturation ou remboursement</text>
+  <text x="151" y="374" font-size="12" font-weight="700" fill="#1A1A2E" text-anchor="end">7,5&#160;%</text>
+  <rect x="16" y="380" width="135" height="18" rx="3" fill="#185FA5"/>
+
+  <line x1="16" y1="398" x2="304" y2="398" stroke="#C9CDD3" stroke-width="1"/>
+  <text x="16" y="414" font-size="9.5" fill="#6B7280" text-anchor="start">0</text>
+  <text x="88" y="414" font-size="9.5" fill="#6B7280" text-anchor="middle">4</text>
+  <text x="160" y="414" font-size="9.5" fill="#6B7280" text-anchor="middle">8</text>
+  <text x="232" y="414" font-size="9.5" fill="#6B7280" text-anchor="middle">12</text>
+  <text x="304" y="414" font-size="9.5" fill="#6B7280" text-anchor="end">16&#160;%</text>
+
+  <text x="16" y="434" font-size="10" fill="#6B7280">Contexte de l’étude : ne mesure pas les causes</text>
+  <text x="16" y="448" font-size="10" fill="#6B7280">d’une stagnation dans l’apprentissage.</text>
+
+  <rect x="16" y="460" width="288" height="76" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <text x="28" y="480" font-size="9.8" fill="#4B5563">Analyse Langlink&#160;: 37&#160;606 avis négatifs</text>
+  <text x="28" y="495" font-size="9.8" fill="#4B5563">d’applications de langues. Un même avis peut</text>
+  <text x="28" y="510" font-size="9.8" fill="#4B5563">mentionner plusieurs thèmes&#160;; le repérage</text>
+  <text x="28" y="525" font-size="9.8" fill="#4B5563">lexical ne capte pas toutes les formulations.</text>
+</svg>

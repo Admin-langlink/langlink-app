@@ -1,0 +1,58 @@
+{{ define "main" }}
+
+<article class="section">
+  <div class="container" style="max-width: 720px;">
+
+    <header>
+      <h1>{{ .Title }}</h1>
+
+      {{ if not .Date.IsZero }}
+        <p>
+          {{ if eq .Language.Lang "en" }}Published on{{ else }}Publié le{{ end }}
+          <time datetime="{{ .Date.Format "2006-01-02" }}">
+            {{ .Date.Format "2006-01-02" }}
+          </time>
+        </p>
+      {{ end }}
+
+      {{ with .Params.author }}
+        <p>{{ if eq $.Language.Lang "en" }}By{{ else }}Par{{ end }} {{ . }}</p>
+      {{ end }}
+
+      {{ with .Translations }}
+        <nav aria-label="{{ if eq $.Language.Lang "en" }}Available languages{{ else }}Langues disponibles{{ end }}">
+          {{ range . }}
+            <a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">
+              {{ .Language.LanguageName }}
+            </a>
+          {{ end }}
+        </nav>
+      {{ end }}
+    </header>
+
+    <div class="blog-article-content">
+  {{ .Content }}
+</div>
+
+
+    {{ with .GetTerms "tags" }}
+      <section>
+        <h2>{{ if eq $.Language.Lang "en" }}Topics{{ else }}Sujets{{ end }}</h2>
+        <ul>
+          {{ range . }}
+            <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+          {{ end }}
+        </ul>
+      </section>
+    {{ end }}
+
+    <p>
+      <a href="{{ .CurrentSection.RelPermalink }}">
+        {{ if eq .Language.Lang "en" }}Back to the blog{{ else }}Retour au blog{{ end }}
+      </a>
+    </p>
+
+  </div>
+</article>
+
+{{ end }}

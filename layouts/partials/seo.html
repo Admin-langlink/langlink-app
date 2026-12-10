@@ -1,24 +1,72 @@
 {{ $title := .Title | default .Site.Title }}
-{{ $description := .Params.description | default .Site.Params.description }}
-{{ $section := .Section | default "default" }}
-{{ $ogImage := printf "images/og-%s.png" $section }}
+{{ $fullTitle := $title }}
 
-{{ if strings.HasSuffix $title "Langlink" }}
-  <title>{{ $title }}</title>
-{{ else }}
-  <title>{{ $title }} — Langlink</title>
+{{ if not (strings.Contains (lower $title) "langlink") }}
+  {{ $fullTitle = printf "%s — Langlink" $title }}
 {{ end }}
+
+{{ $defaultDescription := .Site.Params.description }}
+{{ if eq .Language.Lang "en" }}
+  {{ $defaultDescription = "Discover Langlink and explore language learning through collaborative cultural projects." }}
+{{ end }}
+{{ $description := .Params.description | default $defaultDescription }}
+
+{{ $section := .Section | default "default" }}
+{{ $ogImage := "images/og-default.png" }}
+{{ if or (eq $section "classroom") (eq $section "mosaic") }}
+  {{ $ogImage = printf "images/og-%s.png" $section }}
+{{ end }}
+{{ $ogImageURL := $ogImage | absURL }}
+
+{{ $ogLocale := "fr_FR" }}
+{{ if eq .Language.Lang "en" }}
+  {{ $ogLocale = "en_US" }}
+{{ end }}
+
+{{ $isBlogArticle := and (eq .Section "blog") .IsPage }}
+
+<title>{{ $fullTitle }}</title>
 <meta name="description" content="{{ $description }}" />
 <link rel="canonical" href="{{ .Permalink }}" />
+{{ if and (eq .Kind "taxonomy") (eq (len .Pages) 0) }}
+  <meta name="robots" content="noindex, follow" />
+{{ end }}
 
-<meta property="og:title" content="{{ $title }} — Langlink" />
+<meta property="og:title" content="{{ $fullTitle }}" />
 <meta property="og:description" content="{{ $description }}" />
 <meta property="og:url" content="{{ .Permalink }}" />
-<meta property="og:image" content="{{ .Site.BaseURL }}{{ $ogImage }}" />
-<meta property="og:type" content="website" />
-<meta property="og:locale" content="fr_FR" />
+<meta property="og:image" content="{{ $ogImageURL }}" />
+<meta property="og:type" content="{{ if $isBlogArticle }}article{{ else }}website{{ end }}" />
+<meta property="og:locale" content="{{ $ogLocale }}" />
 
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="{{ $title }} — Langlink" />
+<meta name="twitter:title" content="{{ $fullTitle }}" />
 <meta name="twitter:description" content="{{ $description }}" />
-<meta name="twitter:image" content="{{ .Site.BaseURL }}{{ $ogImage }}" />
+<meta name="twitter:image" content="{{ $ogImageURL }}" />
+
+{{/* Liens entre les versions traduites du blog */}}
+{{ if and (eq .Section "blog") .IsTranslated }}
+  {{ range .AllTranslations }}
+    <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}" />
+  {{ end }}
+{{ end }}
+
+{{/* Données structurées de la page courante, indépendantes des traductions */}}
+{{ if $isBlogArticle }}
+  {{ $articleData := dict
+    "@context" "https://schema.org"
+    "@type" "BlogPosting"
+    "headline" $title
+    "description" $description
+    "url" .Permalink
+    "inLanguage" .Language.Lang
+  }}
+
+  {{ if not .Date.IsZero }}
+    {{ $articleData = merge $articleData (dict
+      "datePublished" (.Date.Format "2006-01-02")
+    ) }}
+  {{ end }}
+
+  <script type="application/ld+json">{{ $articleData | jsonify | safeJS }}</script>
+{{ end }}

@@ -1,0 +1,48 @@
+{{ define "main" }}
+
+<div class="section">
+  <div class="container" style="max-width: 720px;">
+
+    <h1>
+      {{ if eq .Language.Lang "en" }}Topic{{ else }}Sujet{{ end }} :
+      {{ .Title }}
+    </h1>
+
+    {{ with .Content }}
+      <div>{{ . }}</div>
+    {{ end }}
+
+    <section>
+      <h2>Articles</h2>
+
+      {{ range .Pages.ByDate.Reverse }}
+        <article>
+          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+
+          {{ if not .Date.IsZero }}
+            <p>
+              <time datetime="{{ .Date.Format "2006-01-02" }}">
+                {{ .Date.Format "2006-01-02" }}
+              </time>
+            </p>
+          {{ end }}
+
+          {{ with .Description }}
+            <p>{{ . }}</p>
+          {{ end }}
+        </article>
+      {{ else }}
+        <p>
+          {{ if eq .Language.Lang "en" }}
+            No articles for this topic yet.
+          {{ else }}
+            Aucun article pour ce sujet pour le moment.
+          {{ end }}
+        </p>
+      {{ end }}
+    </section>
+
+  </div>
+</div>
+
+{{ end }}

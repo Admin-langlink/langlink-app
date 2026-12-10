@@ -1,28 +1,64 @@
+{{ $isEn := eq .Language.Lang "en" }}
+
 <footer class="footer">
   <div class="container">
     <div class="footer__inner">
 
       <div class="footer__brand">
         <div class="footer__logo">Langlink</div>
-        <p>Connectez votre classe au monde avec des projets culturels communs.</p>
+        <p>
+          {{ if $isEn }}
+            Connect your class to the world through shared cultural projects.
+          {{ else }}
+            Connectez votre classe au monde avec des projets culturels communs.
+          {{ end }}
+        </p>
       </div>
 
       <div>
-        <p style="font-weight:500; margin-bottom:0.75rem; color:var(--color-text);">Navigation</p>
+        <p style="font-weight:500; margin-bottom:0.75rem; color:var(--color-text);">
+          Navigation
+        </p>
+
         <ul class="footer__links">
-          <li><a href="/a-propos/">À propos</a></li>
-          <li><a href="/application/">L'application</a></li>
-          <li><a href="/ressources/">Ressources</a></li>
-          <li><a href="/contact/">Contact</a></li>
-          <li><a href="/mentions-legales/">Mentions légales</a></li>
+          <li>
+            <a href="/a-propos/" hreflang="fr">
+              {{ if $isEn }}About{{ else }}À propos{{ end }}
+            </a>
+          </li>
+          <li>
+            <a href="/application/" hreflang="fr">
+              {{ if $isEn }}The application{{ else }}L'application{{ end }}
+            </a>
+          </li>
+          <li>
+            <a href="/ressources/" hreflang="fr">
+              {{ if $isEn }}Resources{{ else }}Ressources{{ end }}
+            </a>
+          </li>
+          <li>
+            <a href="{{ if $isEn }}/en/blog/{{ else }}/blog/{{ end }}">Blog</a>
+          </li>
+          <li><a href="/contact/" hreflang="fr">Contact</a></li>
+          <li>
+            <a href="/mentions-legales/" hreflang="fr">
+              {{ if $isEn }}Legal notice{{ else }}Mentions légales{{ end }}
+            </a>
+          </li>
         </ul>
+
+        {{ if $isEn }}
+          <p>Links other than Blog lead to pages in French.</p>
+        {{ end }}
       </div>
 
     </div>
 
     <div class="footer__bottom">
       <span>© {{ now.Year }} Langlink</span>
-      <span> -site en construction</span>
+      <span>
+        - {{ if $isEn }}site under construction{{ else }}site en construction{{ end }}
+      </span>
     </div>
   </div>
 </footer>
