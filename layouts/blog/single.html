@@ -55,4 +55,29 @@
   </div>
 </article>
 
+<dialog
+  class="blog-zoom"
+  aria-label="{{ if eq .Language.Lang "en" }}Enlarged image{{ else }}Image agrandie{{ end }}"
+>
+  <div class="blog-zoom__header">
+    <span>
+      {{ if eq .Language.Lang "en" }}
+        Scroll to explore the image.
+      {{ else }}
+        Faites défiler pour explorer l’image.
+      {{ end }}
+    </span>
+
+    <button type="button" class="blog-zoom__close">
+      {{ if eq .Language.Lang "en" }}Close{{ else }}Fermer{{ end }}
+    </button>
+  </div>
+
+  <div class="blog-zoom__viewport" tabindex="0">
+    <img class="blog-zoom__image" alt="">
+  </div>
+</dialog>
+
+<script src="{{ "js/blog-zoom.js" | relURL }}" defer></script>
+
 {{ end }}
