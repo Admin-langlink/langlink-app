@@ -11,11 +11,15 @@ tags:
 draft: false
 ---
 
-Vous pratiquez l’anglais régulièrement. Vous reconnaissez davantage de mots, vous réussissez des exercices et vous comprenez mieux certains contenus. Pourtant, lorsqu’une conversation prend une direction inattendue, vous cherchez encore vos phrases.
+Vous utilisez une application pour apprendre l’anglais. Vous terminez vos leçons, répétez des exercices et pratiquez peut-être depuis plusieurs mois. Pourtant, lorsqu’une conversation prend une direction inattendue, vous cherchez encore vos mots.
 
-Ou bien vous reprenez l’anglais après plusieurs années et vous avez l’impression d’avoir presque tout oublié. Vous vous demandez alors si vous êtes débutant, si votre méthode vous convient encore ou si vous avez atteint un palier.
+Pour certains apprenants, c’est à ce moment que les progrès deviennent difficiles à percevoir. Répéter une activité peut aider à mémoriser et à entretenir une habitude. Mais faire davantage du même exercice ne montre pas nécessairement si l’on sait utiliser la langue dans une autre situation.
 
-**Cette impression ne signifie pas nécessairement que vos efforts ont été inutiles.** Elle invite à poser une question plus précise : votre pratique vous prépare-t-elle à ce que vous souhaitez réellement savoir faire ?
+Pour mieux comprendre ces expériences, nous avons analysé **85 782 avis publics d’utilisateurs d’applications d’apprentissage et d’échange linguistique**. Positifs comme négatifs, ces avis ont été publiés entre janvier 2023 et octobre 2026 dans douze pays européens.
+
+Certaines personnes évoquent des activités répétitives, un contenu limité ou une frustration face à leur progression. D’autres apprécient la régularité, la conversation ou la clarté des explications. Ces avis ne sont pas des tests de langue : ils montrent ce que leurs auteurs racontent, sans prouver pourquoi une personne se sent bloquée.
+
+Alors, comment savoir si votre pratique vous rapproche de votre objectif ? Et quels critères peuvent vous aider à choisir les outils et les échanges qui vous conviennent ?
 
 ## L’essentiel en bref
 
@@ -184,6 +188,18 @@ Dans les avis négatifs de notre corpus, le prix, la publicité et la facturatio
 Commencez par observer ce qu’elle vous permet de faire et ce que vous aimeriez ajouter. Si vous révisez souvent mais prenez rarement la parole, vous pouvez essayer une activité d’expression. Si vous parlez régulièrement mais rencontrez les mêmes difficultés, vous pouvez chercher un retour plus précis. Si le contenu est devenu trop facile, explorez d’autres sujets ou un niveau plus adapté.
 
 Vous pourrez ensuite réévaluer votre combinaison d’outils. Le bon choix dépend de votre temps, de votre budget et de vos objectifs — pas seulement du nombre de fonctionnalités affichées.
+
+## Une autre approche : le projet Langlink
+
+Et si la pratique d’une langue commençait par une idée que vous avez envie de partager, et pas uniquement par un exercice à terminer ?
+
+**Langlink est en cours de développement** autour de projets culturels collaboratifs. Le projet repose sur trois principes :
+
+- **De vrais échanges avec de vraies personnes.** Les participants partagent leurs idées avec d’autres personnes, plutôt que de s’appuyer uniquement sur des exercices automatisés.
+- **Un projet commun dans un cadre pédagogique.** Les contributions et les échanges s’organisent autour d’un projet culturel partagé, qui donne un objectif et un contexte à la pratique de la langue.
+- **Une communication asynchrone pensée avec la sécurité à l’esprit.** Les participants peuvent contribuer à des moments différents, dans un cadre destiné à prendre en compte certains risques présents sur les plateformes d’échange ouvertes.
+
+Ces principes décrivent la direction du projet. Ils ne signifient pas que toutes les fonctionnalités sont déjà disponibles, ni que tous les risques peuvent être éliminés.
 
 ## Questions fréquentes
 

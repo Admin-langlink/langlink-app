@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 666" width="320" height="666" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="title">A simple cycle for observing progress</title>
+  <desc id="desc">Practical diagram in four numbered steps, linked by downward arrows, with a dashed arrow leading back from step 4 to step 1 to suggest that the cycle repeats. Step 1, choose a situation: for example, share an idea about a film or cultural project. Step 2, try it: express what you want to communicate in your own words. Step 3, get feedback: notice what worked and what was difficult. Step 4, try again later: return to a comparable situation and observe what has changed. This is a practice idea to adapt to your goals and level. It is a practical suggestion, not a protocol validated by the review study: the diagram contains no score, no percentage, no performance curve, no timeframe and no promise of results.</desc>
+  <rect width="320" height="666" fill="#FFFFFF"/>
+
+  <text x="16" y="28" font-size="9" font-weight="600" letter-spacing="1.1" fill="#6B7280">PRACTICAL GUIDE · APPROACH</text>
+
+  <text x="16" y="52" font-size="14.5" font-weight="600" fill="#1A1A2E">“A simple cycle for</text>
+  <text x="16" y="70" font-size="14.5" font-weight="600" fill="#1A1A2E">observing progress”</text>
+
+  <text x="16" y="92" font-size="11.5" fill="#6B7280">A practical suggestion, not a result</text>
+  <text x="16" y="108" font-size="11.5" fill="#6B7280">measured by the review study</text>
+
+  <line x1="16" y1="120" x2="304" y2="120" stroke="#E5E7EB" stroke-width="1"/>
+
+  <path d="M26,524 H12 V164 H18" fill="none" stroke="#185FA5" stroke-width="1.4" stroke-dasharray="4 3" stroke-linecap="round"/>
+  <polygon points="18,159 18,169 24,164" fill="#185FA5"/>
+
+  <rect x="26" y="134" width="278" height="86" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <circle cx="48" cy="158" r="11" fill="#185FA5"/>
+  <text x="48" y="162" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="66" y="162" font-size="12.5" font-weight="600" fill="#1A1A2E">Choose a situation</text>
+  <text x="66" y="182" font-size="10.8" fill="#4B5563">For example: share an idea about</text>
+  <text x="66" y="197" font-size="10.8" fill="#4B5563">a film or cultural project.</text>
+  <circle cx="282" cy="158" r="8" fill="none" stroke="#185FA5" stroke-width="1.5"/>
+  <circle cx="282" cy="158" r="2.5" fill="#185FA5"/>
+
+  <line x1="165" y1="222" x2="165" y2="234" stroke="#185FA5" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="160,232 170,232 165,242" fill="#185FA5"/>
+
+  <rect x="26" y="248" width="278" height="86" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <circle cx="48" cy="272" r="11" fill="#185FA5"/>
+  <text x="48" y="276" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="66" y="276" font-size="12.5" font-weight="600" fill="#1A1A2E">Try it</text>
+  <text x="66" y="296" font-size="10.8" fill="#4B5563">Express what you want to communicate</text>
+  <text x="66" y="311" font-size="10.8" fill="#4B5563">in your own words.</text>
+  <path d="M271,264 H293 V278 H280 L274,283 V278 H271 Z" fill="none" stroke="#185FA5" stroke-width="1.5" stroke-linejoin="round"/>
+
+  <line x1="165" y1="336" x2="165" y2="348" stroke="#185FA5" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="160,346 170,346 165,356" fill="#185FA5"/>
+
+  <rect x="26" y="362" width="278" height="86" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <circle cx="48" cy="386" r="11" fill="#185FA5"/>
+  <text x="48" y="390" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="66" y="390" font-size="12.5" font-weight="600" fill="#1A1A2E">Get feedback</text>
+  <text x="66" y="410" font-size="10.8" fill="#4B5563">Notice what worked and what was</text>
+  <text x="66" y="425" font-size="10.8" fill="#4B5563">difficult.</text>
+  <circle cx="282" cy="386" r="8.5" fill="none" stroke="#185FA5" stroke-width="1.5"/>
+  <polyline points="277.5,386 281,389.5 287.5,382" fill="none" stroke="#185FA5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <line x1="165" y1="450" x2="165" y2="462" stroke="#185FA5" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="160,460 170,460 165,470" fill="#185FA5"/>
+
+  <rect x="26" y="476" width="278" height="86" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <circle cx="48" cy="500" r="11" fill="#185FA5"/>
+  <text x="48" y="504" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="66" y="504" font-size="12.5" font-weight="600" fill="#1A1A2E">Try again later</text>
+  <text x="66" y="524" font-size="10.8" fill="#4B5563">Return to a comparable situation and</text>
+  <text x="66" y="539" font-size="10.8" fill="#4B5563">observe what has changed.</text>
+  <path d="M274,504 V494 a5,5 0 0 1 10,0 V499" fill="none" stroke="#185FA5" stroke-width="1.5" stroke-linecap="round"/>
+  <polygon points="281,497 287,497 284,503" fill="#185FA5"/>
+
+  <text x="16" y="582" font-size="10" fill="#6B7280">Practical suggestion, not a protocol validated</text>
+  <text x="16" y="596" font-size="10" fill="#6B7280">by the review study.</text>
+
+  <rect x="16" y="610" width="288" height="42" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <text x="28" y="628" font-size="10.2" fill="#4B5563">A practice idea to adapt to your goals</text>
+  <text x="28" y="643" font-size="10.2" fill="#4B5563">and level.</text>
+</svg>

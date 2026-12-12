@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 688" width="320" height="688" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="title">Choosing a language app: 5 useful questions</title>
+  <desc id="desc">Grid of five reflection questions to ask before choosing a language-learning app, shown as a vertical list of numbered cards from 1 to 5, with no ranking and no logo. Question 1, level: does the content fit what I already know? Question 2, practice: can I form and communicate my own ideas? Question 3, feedback: do I understand my mistakes and how to work on them? Question 4, progress: can I observe progress towards a goal that matters to me? Question 5, price and trust: are the trial, payment and cancellation terms clear? This guide is not a ranking or a validated score. It does not describe features currently available in Langlink. The criteria are to be adapted to your goals: the right criteria depend on your goals and how you learn, and no single answer is presented as suitable for every learner.</desc>
+  <rect width="320" height="688" fill="#FFFFFF"/>
+
+  <text x="16" y="28" font-size="9" font-weight="600" letter-spacing="1.1" fill="#6B7280">GUIDE · CHOOSING AN APP</text>
+
+  <text x="16" y="52" font-size="14.5" font-weight="600" fill="#1A1A2E">“Choosing a language app:</text>
+  <text x="16" y="70" font-size="14.5" font-weight="600" fill="#1A1A2E">5 useful questions”</text>
+
+  <text x="16" y="90" font-size="11.5" fill="#6B7280">Adapt these criteria to your goals</text>
+
+  <line x1="16" y1="102" x2="304" y2="102" stroke="#E5E7EB" stroke-width="1"/>
+
+  <text x="16" y="122" font-size="10.2" fill="#4B5563">This guide is not a ranking or a validated score.</text>
+  <text x="16" y="138" font-size="10.2" fill="#4B5563">It does not describe features currently</text>
+  <text x="16" y="154" font-size="10.2" fill="#4B5563">available in Langlink.</text>
+
+  <rect x="16" y="172" width="288" height="76" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <circle cx="42" cy="196" r="11" fill="#185FA5"/>
+  <text x="42" y="200" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="62" y="200" font-size="12.5" font-weight="600" fill="#1A1A2E">Level</text>
+  <text x="62" y="222" font-size="10.8" fill="#4B5563">Does the content fit what I</text>
+  <text x="62" y="237" font-size="10.8" fill="#4B5563">already know?</text>
+
+  <rect x="16" y="260" width="288" height="76" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <circle cx="42" cy="284" r="11" fill="#185FA5"/>
+  <text x="42" y="288" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="62" y="288" font-size="12.5" font-weight="600" fill="#1A1A2E">Practice</text>
+  <text x="62" y="310" font-size="10.8" fill="#4B5563">Can I form and communicate my</text>
+  <text x="62" y="325" font-size="10.8" fill="#4B5563">own ideas?</text>
+
+  <rect x="16" y="348" width="288" height="76" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <circle cx="42" cy="372" r="11" fill="#185FA5"/>
+  <text x="42" y="376" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="62" y="376" font-size="12.5" font-weight="600" fill="#1A1A2E">Feedback</text>
+  <text x="62" y="398" font-size="10.8" fill="#4B5563">Do I understand my mistakes and</text>
+  <text x="62" y="413" font-size="10.8" fill="#4B5563">how to work on them?</text>
+
+  <rect x="16" y="436" width="288" height="76" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <circle cx="42" cy="460" r="11" fill="#185FA5"/>
+  <text x="42" y="464" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="62" y="464" font-size="12.5" font-weight="600" fill="#1A1A2E">Progress</text>
+  <text x="62" y="486" font-size="10.8" fill="#4B5563">Can I observe progress towards a</text>
+  <text x="62" y="501" font-size="10.8" fill="#4B5563">goal that matters to me?</text>
+
+  <rect x="16" y="524" width="288" height="76" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <circle cx="42" cy="548" r="11" fill="#185FA5"/>
+  <text x="42" y="552" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="62" y="552" font-size="12.5" font-weight="600" fill="#1A1A2E">Price and trust</text>
+  <text x="62" y="574" font-size="10.8" fill="#4B5563">Are the trial, payment and cancellation</text>
+  <text x="62" y="589" font-size="10.8" fill="#4B5563">terms clear?</text>
+
+  <rect x="16" y="620" width="288" height="52" rx="10" fill="#F7F7F8" stroke="#E5E7EB"/>
+  <text x="28" y="641" font-size="10.2" fill="#4B5563">The right criteria depend on your goals</text>
+  <text x="28" y="656" font-size="10.2" fill="#4B5563">and how you learn.</text>
+</svg>
