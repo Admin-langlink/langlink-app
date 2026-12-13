@@ -194,3 +194,180 @@ collections:
         widget: richtext
         hint: "Structurez le texte avec des titres et indiquez vos sources."
         i18n: true
+  - name: mosaic-landing
+    label: "Landing Mosaic"
+    i18n: true
+    files:
+      - name: accueil
+        label: "Accueil Mosaic"
+        file: "content/mosaic/_index.{{locale}}.md"
+        i18n:
+          omit_default_locale_from_file_path: true
+        fields:
+          - { name: title, label: "Titre SEO", widget: string, i18n: true }
+          - { name: subtitle, label: "Sous-titre", widget: string, required: false, i18n: true }
+          - { name: description, label: "Description SEO", widget: text, i18n: true }
+          - { name: draft, label: "Brouillon", widget: boolean, required: false, i18n: true }
+
+          - name: hero
+            label: "01 — Héros"
+            widget: object
+            i18n: true
+            fields:
+              - { name: pill, label: "Pastille", widget: string, required: false, i18n: true }
+              - { name: title, label: "Début du titre", widget: string, required: false, i18n: true }
+              - { name: title_em, label: "Texte en italique", widget: string, required: false, i18n: true }
+              - { name: title_end, label: "Fin du titre", widget: string, required: false, i18n: true }
+              - { name: from, label: "Expression barrée", widget: string, required: false, i18n: true }
+              - { name: to, label: "Expression mise en avant", widget: string, required: false, i18n: true }
+
+          - name: form
+            label: "02 — Appels à inscription"
+            widget: object
+            i18n: true
+            fields:
+              - { name: button, label: "Texte du bouton", widget: string, required: false, i18n: true }
+              - { name: micro_hero, label: "Texte sous le formulaire du héros", widget: string, required: false, i18n: true }
+              - { name: micro_final, label: "Texte sous le formulaire final", widget: string, required: false, i18n: true }
+
+          - name: phone
+            label: "03 — Téléphone de démonstration"
+            widget: object
+            i18n: true
+            fields:
+              - { name: meta, label: "Libellé supérieur", widget: string, required: false, i18n: true }
+              - { name: chip, label: "Langue de l’exemple", widget: string, required: false, i18n: true }
+              - { name: card1, label: "Titre de la contribution", widget: string, required: false, i18n: true }
+              - { name: flag, label: "Libellé intermédiaire", widget: string, required: false, i18n: true }
+              - { name: card2, label: "Titre de l’explication", widget: string, required: false, i18n: true }
+              - { name: explain_a, label: "Explication — début", widget: string, required: false, i18n: true }
+              - { name: explain_em, label: "Explication — italique", widget: string, required: false, i18n: true }
+              - { name: explain_b, label: "Explication — fin", widget: string, required: false, i18n: true }
+              - { name: who, label: "Libellé de l’échange", widget: string, required: false, i18n: true }
+              - { name: wait, label: "État initial", widget: string, required: false, i18n: true }
+              - { name: ok, label: "État final", widget: string, required: false, i18n: true }
+              - { name: bubble, label: "Exemple de réponse", widget: string, required: false, i18n: true }
+              - { name: bubble_meta, label: "Légende de la réponse", widget: string, required: false, i18n: true }
+              - { name: foot, label: "Texte en bas du téléphone", widget: string, required: false, i18n: true }
+
+          - name: trust
+            label: "04 — Messages de réassurance"
+            widget: object
+            i18n: true
+            fields:
+              - { name: model, label: "Premier message", widget: string, required: false, i18n: true }
+              - { name: human, label: "Deuxième message", widget: string, required: false, i18n: true }
+              - { name: score, label: "Troisième message", widget: string, required: false, i18n: true }
+
+          - name: s1
+            label: "05 — Trajectoire et courbe"
+            widget: object
+            i18n: true
+            fields:
+              - { name: label, label: "Étiquette", widget: string, required: false, i18n: true }
+              - { name: title, label: "Titre", widget: string, required: false, i18n: true }
+              - { name: r1k, label: "Ligne 1 — expression", widget: string, required: false, i18n: true }
+              - { name: r1v, label: "Ligne 1 — complément", widget: string, required: false, i18n: true }
+              - { name: r2k, label: "Ligne 2 — expression", widget: string, required: false, i18n: true }
+              - { name: r2v, label: "Ligne 2 — complément", widget: string, required: false, i18n: true }
+              - { name: r3k, label: "Ligne 3 — expression", widget: string, required: false, i18n: true }
+              - { name: r3v, label: "Ligne 3 — complément", widget: string, required: false, i18n: true }
+              - { name: turn_a, label: "Conclusion — début", widget: string, required: false, i18n: true }
+              - { name: turn_em, label: "Conclusion — italique", widget: string, required: false, i18n: true }
+              - { name: chart_ceiling, label: "Courbe — annotation", widget: string, required: false, i18n: true }
+              - { name: chart_them, label: "Courbe — première légende", widget: string, required: false, i18n: true }
+              - { name: chart_us, label: "Courbe — seconde légende", widget: string, required: false, i18n: true }
+
+          - name: s2
+            label: "06 — Trois rôles"
+            widget: object
+            i18n: true
+            fields:
+              - { name: label, label: "Étiquette", widget: string, required: false, i18n: true }
+              - { name: title, label: "Titre — début", widget: string, required: false, i18n: true }
+              - { name: title_em, label: "Titre — italique", widget: string, required: false, i18n: true }
+              - { name: ring1, label: "Anneau — premier rôle", widget: string, required: false, i18n: true }
+              - { name: ring2, label: "Anneau — deuxième rôle", widget: string, required: false, i18n: true }
+              - { name: ring3, label: "Anneau — troisième rôle", widget: string, required: false, i18n: true }
+              - { name: ring_k, label: "Anneau — centre, début", widget: string, required: false, i18n: true }
+              - { name: ring_v, label: "Anneau — centre, fin", widget: string, required: false, i18n: true }
+              - { name: role1_title, label: "Rôle 1 — titre", widget: string, required: false, i18n: true }
+              - { name: role1_lead, label: "Rôle 1 — texte fort", widget: string, required: false, i18n: true }
+              - { name: role1_rest, label: "Rôle 1 — complément", widget: string, required: false, i18n: true }
+              - { name: role1_lab, label: "Rôle 1 — étiquette", widget: string, required: false, i18n: true }
+              - { name: role2_title, label: "Rôle 2 — titre", widget: string, required: false, i18n: true }
+              - { name: role2_lead, label: "Rôle 2 — texte fort", widget: string, required: false, i18n: true }
+              - { name: role2_rest, label: "Rôle 2 — complément", widget: string, required: false, i18n: true }
+              - { name: role2_lab, label: "Rôle 2 — étiquette", widget: string, required: false, i18n: true }
+              - { name: role3_title, label: "Rôle 3 — titre", widget: string, required: false, i18n: true }
+              - { name: role3_lead, label: "Rôle 3 — texte fort", widget: string, required: false, i18n: true }
+              - { name: role3_rest, label: "Rôle 3 — complément", widget: string, required: false, i18n: true }
+              - { name: role3_lab, label: "Rôle 3 — étiquette", widget: string, required: false, i18n: true }
+              - { name: sup_human, label: "Schéma — premier libellé", widget: string, required: false, i18n: true }
+              - { name: sup_label, label: "Schéma — lien", widget: string, required: false, i18n: true }
+              - { name: sup_ai, label: "Schéma — second libellé", widget: string, required: false, i18n: true }
+              - { name: levels_cap, label: "Échelle — introduction", widget: string, required: false, i18n: true }
+              - { name: levels_1, label: "Échelle — niveau 1", widget: string, required: false, i18n: true }
+              - { name: levels_2, label: "Échelle — niveau 2", widget: string, required: false, i18n: true }
+              - { name: levels_3, label: "Échelle — niveau 3", widget: string, required: false, i18n: true }
+
+          - name: s3
+            label: "07 — La Fresque"
+            widget: object
+            i18n: true
+            fields:
+              - { name: label, label: "Étiquette", widget: string, required: false, i18n: true }
+              - { name: title, label: "Titre — début", widget: string, required: false, i18n: true }
+              - { name: title_em, label: "Titre — italique", widget: string, required: false, i18n: true }
+              - { name: constel_left, label: "Schéma — gauche", widget: string, required: false, i18n: true }
+              - { name: constel_right, label: "Schéma — droite", widget: string, required: false, i18n: true }
+              - { name: constel_bottom, label: "Schéma — légende", widget: string, required: false, i18n: true }
+              - { name: quote_1, label: "Phrase 1 — début", widget: string, required: false, i18n: true }
+              - { name: quote_1_b, label: "Phrase 1 — texte fort", widget: string, required: false, i18n: true }
+              - { name: quote_2, label: "Phrase 2 — début", widget: string, required: false, i18n: true }
+              - { name: quote_2_b, label: "Phrase 2 — texte fort", widget: string, required: false, i18n: true }
+              - { name: quote_2_rest, label: "Phrase 2 — fin", widget: string, required: false, i18n: true }
+              - { name: quote_3, label: "Phrase finale", widget: string, required: false, i18n: true }
+
+          - name: s4
+            label: "08 — La différence"
+            widget: object
+            i18n: true
+            fields:
+              - { name: label, label: "Étiquette", widget: string, required: false, i18n: true }
+              - { name: title, label: "Titre", widget: string, required: false, i18n: true }
+              - { name: c1, label: "Ligne 1 — critère", widget: string, required: false, i18n: true }
+              - { name: c1a, label: "Ligne 1 — premier terme", widget: string, required: false, i18n: true }
+              - { name: c1b, label: "Ligne 1 — second terme", widget: string, required: false, i18n: true }
+              - { name: c2, label: "Ligne 2 — critère", widget: string, required: false, i18n: true }
+              - { name: c2a, label: "Ligne 2 — premier terme", widget: string, required: false, i18n: true }
+              - { name: c2b, label: "Ligne 2 — second terme", widget: string, required: false, i18n: true }
+              - { name: c3, label: "Ligne 3 — critère", widget: string, required: false, i18n: true }
+              - { name: c3a, label: "Ligne 3 — premier terme", widget: string, required: false, i18n: true }
+              - { name: c3b, label: "Ligne 3 — second terme", widget: string, required: false, i18n: true }
+              - { name: c4, label: "Ligne 4 — critère", widget: string, required: false, i18n: true }
+              - { name: c4a, label: "Ligne 4 — premier terme", widget: string, required: false, i18n: true }
+              - { name: c4b, label: "Ligne 4 — second terme", widget: string, required: false, i18n: true }
+
+          - name: cta
+            label: "09 — Bandeau d’inscription"
+            widget: object
+            i18n: true
+            fields:
+              - { name: title, label: "Titre", widget: string, required: false, i18n: true }
+              - { name: p, label: "Texte", widget: string, required: false, i18n: true }
+
+          - name: final
+            label: "10 — Formulaire final"
+            widget: object
+            i18n: true
+            fields:
+              - { name: title, label: "Titre — début", widget: string, required: false, i18n: true }
+              - { name: title_em, label: "Titre — italique", widget: string, required: false, i18n: true }
+              - { name: title_end, label: "Titre — fin", widget: string, required: false, i18n: true }
+
+          - name: body
+            label: "Contenu Markdown existant"
+            widget: richtext
+            required: false
+            i18n: true
