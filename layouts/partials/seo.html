@@ -44,12 +44,18 @@
 <meta name="twitter:description" content="{{ $description }}" />
 <meta name="twitter:image" content="{{ $ogImageURL }}" />
 
-{{/* Liens entre les versions traduites du blog */}}
-{{ if and (eq .Section "blog") .IsTranslated }}
+{{/* Traductions du blog et des accueils Mosaic */}}
+{{ $isMosaicHome := and .IsSection (or
+  (eq .RelPermalink "/mosaic/")
+  (eq .RelPermalink "/en/mosaic/")
+) }}
+
+{{ if and .IsTranslated (or (eq .Section "blog") $isMosaicHome) }}
   {{ range .AllTranslations }}
     <link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}" />
   {{ end }}
 {{ end }}
+
 
 {{/* Données structurées de la page courante, indépendantes des traductions */}}
 {{ if $isBlogArticle }}

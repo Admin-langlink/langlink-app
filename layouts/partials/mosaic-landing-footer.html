@@ -1,0 +1,37 @@
+{{ $isEn := eq .Language.Lang "en" }}
+
+<footer class="mosaic-landing-footer">
+  <div class="mosaic-landing-footer__inner">
+
+    <div class="mosaic-landing-footer__grid">
+      <div>
+        <a class="mosaic-landing-footer__brand" href="/">LangLink</a>
+        <p class="mosaic-landing-footer__tagline">
+          {{ if $isEn }}Learn languages through shared cultural projects.{{ else }}Apprendre une langue autour de projets culturels communs.{{ end }}
+        </p>
+      </div>
+
+      <nav
+        class="mosaic-landing-footer__links"
+        aria-label="{{ if $isEn }}Footer links{{ else }}Liens du pied de page{{ end }}"
+      >
+        <a href="/mentions-legales/">
+          {{ if $isEn }}Legal notice (FR){{ else }}Mentions légales{{ end }}
+        </a>
+        <a href="/contact/">
+          {{ if $isEn }}Contact (FR){{ else }}Contact{{ end }}
+        </a>
+        <a href="/classroom/">
+          {{ if $isEn }}For teachers (FR){{ else }}Espace enseignants{{ end }}
+        </a>
+      </nav>
+    </div>
+
+    <div class="mosaic-landing-footer__bottom">
+      <span>
+        © {{ now.Year }} Langlink — {{ if $isEn }}All rights reserved{{ else }}Tous droits réservés{{ end }}
+      </span>
+    </div>
+
+  </div>
+</footer>

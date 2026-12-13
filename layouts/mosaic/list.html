@@ -1,0 +1,20 @@
+{{- /*
+  Gabarit de la page /mosaic/ — remplace _default/list.html pour cette section.
+
+  À placer dans : layouts/mosaic/list.html
+
+  Pourquoi un gabarit de section dédié : votre _default/list.html affiche
+  {{ partial "hero.html" . }} puis {{ .Content }} — c'est-à-dire un hero
+  standard suivi d'un texte Markdown. La landing, elle, n'a ni hero standard
+  ni Markdown : elle a sa propre structure complète. Il faut donc un gabarit
+  à part, sinon elle serait encadrée par un hero qui ne la concerne pas.
+
+  Ce fichier N'OUVRE PAS <html> : le baseof.html du site s'en charge, et
+  fournit le menu (nav-mosaic) et le pied de page (footer-mosaic).
+*/ -}}
+
+{{ define "main" }}
+
+  {{ partial "landing-mosaic.html" . }}
+
+{{ end }}

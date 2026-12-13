@@ -1,0 +1,22 @@
+{{ $isEn := eq .Language.Lang "en" }}
+
+<div class="mosaic-tally">
+  <iframe
+    src="https://tally.so/embed/e5B75J?alignLeft=1&hideTitle=1&transparentBackground=1"
+    title="{{ if $isEn }}Langlink Mosaic waiting list form{{ else }}Formulaire de liste d’attente Langlink Mosaic{{ end }}"
+    loading="lazy"
+    width="100%"
+    height="700"
+    style="border: 0; display: block;"
+  ></iframe>
+
+  <p>
+    {{ if $isEn }}
+      If the form does not appear,
+      <a href="https://tally.so/r/e5B75J">open it on Tally</a>.
+    {{ else }}
+      Si le formulaire ne s’affiche pas,
+      <a href="https://tally.so/r/e5B75J">ouvre-le sur Tally</a>.
+    {{ end }}
+  </p>
+</div>

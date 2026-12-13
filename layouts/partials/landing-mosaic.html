@@ -1,0 +1,424 @@
+{{- /*
+  Landing Mosaic — corps de page.
+
+  Appelé par layouts/mosaic/single.html (ou _default/single.html si vous
+  préférez). Ce partial n'ouvre ni <html> ni <head> : il s'insère dans le
+  baseof.html du site, entre le menu et le pied de page.
+
+  Tous les identifiants sont préfixés ll- et toutes les variables CSS aussi,
+  pour ne pas percuter main.css (qui définit --ease, --color-*, --font-*…).
+*/ -}}
+
+{{- $c := .Params -}}
+
+<div class="ll-landing" data-theme="b2c">
+
+
+
+{{/* ---------------- HÉROS ---------------- */}}
+<section>
+  <div class="wrap hero">
+    <div>
+      <span class="pill rv" style="--i:0"><i></i>{{ $c.hero.pill }}</span>
+
+      <h1 class="rv" style="--i:1">{{ $c.hero.title }} <em>{{ $c.hero.title_em }}</em>{{ $c.hero.title_end }}</h1>
+
+      <div class="swap rv" style="--i:2">
+        <span class="off">{{ $c.hero.from }}</span>
+        <svg width="26" height="10" viewBox="0 0 26 10" fill="none" stroke="currentColor"
+             stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M0 5h20M16 .8 20.2 5 16 9.2"/>
+        </svg>
+        <span class="on">{{ $c.hero.to }}</span>
+      </div>
+
+      <div class="hero-form rv" style="--i:3">
+        {{ partial "mosaic-tally.html" . }}
+        <p class="micro">{{ $c.form.micro_hero }}</p>
+      </div>
+    </div>
+
+    {{/* la démo produit */}}
+    <div class="rv" style="--i:4">
+      <div class="phone">
+        <div class="screen" id="ll-screen">
+          <div class="scr-top"><span>9:41</span><span>{{ $c.phone.meta }}</span></div>
+          <div class="scr-hd"><b>LangLink</b><span class="scr-chip">{{ $c.phone.chip }}</span></div>
+          <div class="scr-body">
+            <div class="card st st-hold">
+              <div class="k">{{ $c.phone.card1 }}</div>
+              <div class="t">Mi abuela <span class="corr">cocina</span> los domingos.<span class="caret"></span></div>
+            </div>
+            <div class="flag st st-2"><i>✓</i><span>{{ $c.phone.flag }}</span></div>
+            <div class="card st st-3">
+              <div class="k">{{ $c.phone.card2 }}</div>
+              <div class="t"><span class="hot">cocina</span> — {{ $c.phone.explain_a }} <em>{{ $c.phone.explain_em }}</em> {{ $c.phone.explain_b }}</div>
+            </div>
+            <div class="gate st-4">
+              <div class="gate-in">
+                <i class="who-h">{{ $c.phone.who }}</i>
+                <span class="gate-wait">{{ $c.phone.wait }}</span>
+                <span class="gate-ok">{{ $c.phone.ok }}</span>
+              </div>
+            </div>
+            <div class="bubble st st-5">
+              {{ $c.phone.bubble }}
+              <small>{{ $c.phone.bubble_meta }}</small>
+            </div>
+          </div>
+          <div class="scr-foot st st-6"><span>{{ $c.phone.foot }}</span><span aria-hidden="true">→</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{/* ---------------- RÉASSURANCE ---------------- */}}
+<div class="trust">
+  <div class="wrap trust-row">
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="4" y="10.5" width="16" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg>
+      <span>{{ $c.trust.model }}</span>
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M5.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/></svg>
+      <span>{{ $c.trust.human }}</span>
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l4.5-6 4 4.5L15 11l6 7"/><path d="M3 20.5h18"/></svg>
+      <span>{{ $c.trust.score }}</span>
+    </div>
+  </div>
+</div>
+
+{{/* ---------------- 01 · LA TRAJECTOIRE ---------------- */}}
+<section class="band" id="ll-trajectoire">
+  <div class="wrap sect">
+    <div class="hero" style="padding:0; align-items:center">
+      <div>
+        <p class="lab rv">{{ $c.s1.label }}</p>
+        <h2 class="rv" style="--i:1; font-size:clamp(28px,3.2vw,44px); margin-top:14px">{{ $c.s1.title }}</h2>
+
+        <div class="flow rv" style="--i:2">
+          <div class="flow-item">
+            <span class="n">01</span><span class="k">{{ $c.s1.r1k }}</span>
+            <span class="dotline"></span><span class="tag">{{ $c.s1.r1v }}</span>
+          </div>
+          <div class="flow-item">
+            <span class="n">02</span><span class="k">{{ $c.s1.r2k }}</span>
+            <span class="dotline"></span><span class="tag">{{ $c.s1.r2v }}</span>
+          </div>
+          <div class="flow-item">
+            <span class="n">03</span><span class="k">{{ $c.s1.r3k }}</span>
+            <span class="dotline"></span><span class="tag">{{ $c.s1.r3v }}</span>
+          </div>
+          <p class="turn">{{ $c.s1.turn_a }} <em>{{ $c.s1.turn_em }}</em></p>
+        </div>
+      </div>
+
+      <div class="chart rv" style="--i:3" data-anim="chart">
+        <svg viewBox="0 0 520 400" fill="none" role="img" aria-label="{{ $c.s1.title }}">
+          <g stroke="#F2F2EF" stroke-width="1">
+            <path d="M40 110H506M40 190H506M40 270H506"/>
+            <path d="M156 30V350M272 30V350M388 30V350"/>
+          </g>
+          <path d="M40 350H506" stroke="#E5E5E1" stroke-width="1.4"/>
+          <path d="M40 150H506" stroke="#C9CAC4" stroke-width="1.5" stroke-dasharray="6 6"/>
+          <text class="svg-lab" x="42" y="141">{{ $c.s1.chart_ceiling }}</text>
+          <path d="M40 344C130 338 160 292 215 240C270 188 300 132 360 96C412 66 462 52 506 42L506 164C340 170 280 188 220 240C160 292 130 340 40 344Z" fill="#9AA2D8" opacity=".14"/>
+          <path class="draw d2" d="M40 344C130 340 160 292 220 240C280 188 340 170 506 164" stroke="#C9CAC4" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round"/>
+          <path class="draw d3" d="M40 344C130 338 160 292 215 240C270 188 300 132 360 96C412 66 462 52 506 42" stroke="#9AA2D8" stroke-width="2.8" stroke-linecap="round"/>
+          <g class="fade" fill="#9AA2D8" stroke="#FBFAF7" stroke-width="2.5">
+            <circle cx="40" cy="344" r="4.5"/><circle cx="215" cy="240" r="4.5"/>
+            <circle cx="360" cy="96" r="4.5"/><circle cx="506" cy="42" r="4.5"/>
+          </g>
+          <g class="fade f2">
+            <circle cx="296" cy="150" r="7.5" fill="#FBFAF7" stroke="#9AA2D8" stroke-width="1.8"/>
+            <circle cx="296" cy="150" r="2.6" fill="#9AA2D8"/>
+          </g>
+        </svg>
+        <div class="chart-legend">
+          <span><i class="lg-dash"></i><span>{{ $c.s1.chart_them }}</span></span>
+          <span><i class="lg-solid"></i><span>{{ $c.s1.chart_us }}</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{/* ---------------- 02 · TROIS RÔLES ---------------- */}}
+<section id="ll-roles">
+  <div class="wrap sect">
+    <p class="lab rv">{{ $c.s2.label }}</p>
+    <h2 class="rv" style="--i:1; font-size:clamp(30px,3.6vw,48px); margin-top:14px; max-width:20ch">{{ $c.s2.title }} <em>{{ $c.s2.title_em }}</em></h2>
+
+    <div class="ringwrap rv" style="--i:2" data-anim="ring" role="img" aria-label="{{ $c.s2.title }} {{ $c.s2.title_em }}">
+      <svg class="ring" viewBox="0 0 480 440" fill="none" aria-hidden="true">
+        <g stroke-linecap="round" stroke-width="6">
+          <path class="arc a1" d="M287 106.3 A 176 118 0 0 1 410.4 249.5" stroke="#AEB5E0"/>
+          <path class="arc a2" d="M363.4 304.2 A 176 118 0 0 1 116.6 304.2" stroke="#8FCFAE"/>
+          <path class="arc a3" d="M69.6 249.5 A 176 118 0 0 1 193 106.3" stroke="#EEA2C0"/>
+        </g>
+        <ellipse class="dots" cx="240" cy="220" rx="176" ry="118" stroke="#B9BCC8"
+                 stroke-width="2.4" stroke-dasharray="0.1 7.4" stroke-linecap="round"/>
+      </svg>
+
+      <div class="ring-node n1" style="background:#E9EAF8; border-color:#9AA2D8; color:#3E4374; box-shadow:0 0 0 5px #FBFAF7, 0 0 0 11px rgba(154,162,216,.22)" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="2.5" y="9" width="19" height="6" rx="1"/><path d="M7 9v3M12 9v3M17 9v3"/></svg>
+      </div>
+      <div class="ring-node n2" style="background:#DFF2E7; border-color:#78BE9C; color:#2C5B44; box-shadow:0 0 0 5px #FBFAF7, 0 0 0 11px rgba(120,190,156,.22)" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="10.4" cy="10.4" r="6.2"/><path d="M15.1 15.1 21 21"/></svg>
+      </div>
+      <div class="ring-node n3" style="background:#FBE3EC; border-color:#E793B5; color:#7A3453; box-shadow:0 0 0 5px #FBFAF7, 0 0 0 11px rgba(231,147,181,.22)" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5v-5h5M15.5 3.5h5v5M20.5 15.5v5h-5M8.5 20.5h-5v-5"/><circle cx="12" cy="10" r="2.1"/><path d="M8.4 16.3c0-2 1.6-3.4 3.6-3.4s3.6 1.4 3.6 3.4"/></svg>
+      </div>
+
+      <div class="ring-lab rl1">{{ $c.s2.ring1 }}</div>
+      <div class="ring-lab rl2">{{ $c.s2.ring2 }}</div>
+      <div class="ring-lab rl3">{{ $c.s2.ring3 }}</div>
+
+      <div class="ring-core">
+        <div class="k">{{ $c.s2.ring_k }}</div>
+        <div class="v">{{ $c.s2.ring_v }}</div>
+      </div>
+    </div>
+
+    <div class="roles">
+      <div class="role r1 rv" style="--i:0">
+        <div class="bar"></div>
+        <h3>{{ $c.s2.role1_title }}</h3>
+        <p class="kw"><b>{{ $c.s2.role1_lead }}</b><br>{{ $c.s2.role1_rest }}</p>
+        <div class="cardfoot"><span class="lab">{{ $c.s2.role1_lab }}</span></div>
+      </div>
+      <div class="role r2 rv" style="--i:1">
+        <div class="bar"></div>
+        <h3>{{ $c.s2.role2_title }}</h3>
+        <p class="kw"><b>{{ $c.s2.role2_lead }}</b><br>{{ $c.s2.role2_rest }}</p>
+        <div class="cardfoot"><span class="lab">{{ $c.s2.role2_lab }}</span></div>
+      </div>
+      <div class="role r3 rv" style="--i:2">
+        <div class="bar"></div>
+        <h3>{{ $c.s2.role3_title }}</h3>
+        <p class="kw"><b>{{ $c.s2.role3_lead }}</b><br>{{ $c.s2.role3_rest }}</p>
+        <div class="cardfoot">
+          <span class="lab">{{ $c.s2.role3_lab }}</span>
+          <div class="sup">
+            <span class="who h">{{ $c.s2.sup_human }}</span>
+            <span class="rel">
+              <em>{{ $c.s2.sup_label }}</em>
+              <svg width="66" height="8" viewBox="0 0 66 8" fill="none" stroke="currentColor"
+                   stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M0 4h60M55 .5l5 3.5-5 3.5"/>
+              </svg>
+            </span>
+            <span class="who i">{{ $c.s2.sup_ai }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="levels rv" style="--i:3">
+      <p class="micro" style="margin-top:0">{{ $c.s2.levels_cap }}</p>
+      <div>
+        <div class="lv-bar"><span class="a"></span><span class="b"></span><span class="c"></span></div>
+        <div class="lv-lab">
+          <span>{{ $c.s2.levels_1 }}</span><span>{{ $c.s2.levels_2 }}</span><span>{{ $c.s2.levels_3 }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{/* ---------------- 03 · LA FRESQUE ---------------- */}}
+<section class="band" id="ll-fresque">
+  <div class="wrap sect">
+    <p class="lab rv">{{ $c.s3.label }}</p>
+    <h2 class="rv" style="--i:1; font-size:clamp(30px,3.6vw,48px); margin-top:14px; max-width:20ch">{{ $c.s3.title }} <em>{{ $c.s3.title_em }}</em></h2>
+
+    <div class="fresque">
+      <div class="constel rv" style="--i:2" data-anim="constel">
+        <svg viewBox="0 0 520 300" fill="none" role="img" aria-label="{{ $c.s3.quote_3 }}">
+          <g stroke="#E5E5E1" stroke-width="1.2">
+            <path d="M96 106L140 156M186 94L140 156M140 156L86 204M140 156L190 216M96 106L186 94M86 204L190 216"/>
+            <path d="M334 100L382 156M428 114L382 156M382 156L330 202M382 156L436 210M334 100L428 114M330 202L436 210"/>
+          </g>
+          <g stroke="#9AA2D8" stroke-width="1.7" stroke-dasharray="4 4" stroke-linecap="round">
+            <path class="ln l1" d="M186 94L334 100"/>
+            <path class="ln l2" d="M140 156L382 156"/>
+            <path class="ln l3" d="M190 216L330 202"/>
+          </g>
+          <g class="cl" fill="#78BE9C" stroke="#FBFAF7" stroke-width="3">
+            <circle cx="96" cy="106" r="7"/><circle cx="186" cy="94" r="7"/>
+            <circle cx="86" cy="204" r="7"/><circle cx="190" cy="216" r="7"/>
+            <circle cx="140" cy="156" r="9.5"/>
+          </g>
+          <g class="cl" fill="#E793B5" stroke="#FBFAF7" stroke-width="3">
+            <circle cx="334" cy="100" r="7"/><circle cx="428" cy="114" r="7"/>
+            <circle cx="330" cy="202" r="7"/><circle cx="436" cy="210" r="7"/>
+            <circle cx="382" cy="156" r="9.5"/>
+          </g>
+          <text class="svg-lab ct" x="140" y="52" text-anchor="middle">{{ $c.s3.constel_left }}</text>
+          <text class="svg-lab ct" x="382" y="52" text-anchor="middle">{{ $c.s3.constel_right }}</text>
+          <text class="svg-lab ct" x="260" y="278" text-anchor="middle">{{ $c.s3.constel_bottom }}</text>
+        </svg>
+      </div>
+
+      <blockquote class="quote rv" style="--i:3">
+        {{ $c.s3.quote_1 }} <b>{{ $c.s3.quote_1_b }}</b>.<br>
+        {{ $c.s3.quote_2 }} <b>{{ $c.s3.quote_2_b }}</b> {{ $c.s3.quote_2_rest }}<br>
+        <em>{{ $c.s3.quote_3 }}</em>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+{{/* ---------------- 04 · LA DIFFÉRENCE ---------------- */}}
+<section id="ll-difference">
+  <div class="wrap sect">
+    <p class="lab rv">{{ $c.s4.label }}</p>
+    <h2 class="rv" style="--i:1; font-size:clamp(28px,3.2vw,44px); margin-top:14px; max-width:24ch">{{ $c.s4.title }}</h2>
+
+    <div class="flow compare rv" style="--i:2">
+      <div class="flow-item">
+        <span class="tag" style="flex:0 0 190px">{{ $c.s4.c1 }}</span>
+        <span class="k faded">{{ $c.s4.c1a }}</span><span class="dotline"></span><span class="k">{{ $c.s4.c1b }}</span>
+      </div>
+      <div class="flow-item">
+        <span class="tag" style="flex:0 0 190px">{{ $c.s4.c2 }}</span>
+        <span class="k faded">{{ $c.s4.c2a }}</span><span class="dotline"></span><span class="k">{{ $c.s4.c2b }}</span>
+      </div>
+      <div class="flow-item">
+        <span class="tag" style="flex:0 0 190px">{{ $c.s4.c3 }}</span>
+        <span class="k faded">{{ $c.s4.c3a }}</span><span class="dotline"></span><span class="k">{{ $c.s4.c3b }}</span>
+      </div>
+      <div class="flow-item">
+        <span class="tag" style="flex:0 0 190px">{{ $c.s4.c4 }}</span>
+        <span class="k faded">{{ $c.s4.c4a }}</span><span class="dotline"></span><span class="k">{{ $c.s4.c4b }}</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{/* ---------------- BANDEAU CTA ---------------- */}}
+<section>
+  <div class="wrap" style="padding-bottom:var(--sect)">
+    <div class="ctaband rv">
+      <div>
+        <h2>{{ $c.cta.title }}</h2>
+        <p>{{ $c.cta.p }}</p>
+      </div>
+      <a class="btn btn-primary" href="#ll-rejoindre">{{ $c.form.button }}</a>
+    </div>
+  </div>
+</section>
+
+{{/* ---------------- CTA FINAL ---------------- */}}
+<section class="band" id="ll-rejoindre">
+  <div class="wrap final">
+    <h2 class="rv">{{ $c.final.title }} <em>{{ $c.final.title_em }}</em>{{ $c.final.title_end }}</h2>
+    <div class="rv" style="--i:1">
+      {{ partial "mosaic-tally.html" . }}
+      <p class="micro">{{ $c.form.micro_final }}</p>
+    </div>
+  </div>
+</section>
+
+
+
+</div>{{/* /.ll-landing */}}
+
+<script>
+/* ============================================================
+   Landing B2C — comportements
+   Aucune dépendance. Aucune fuite hors de .ll-b2c.
+   ============================================================ */
+(function(){
+  'use strict';
+  var root = document.querySelector('.ll-landing');
+  if (!root) return;
+
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* --- apparitions : trois filets de sécurité ---
+     Le contenu ne doit JAMAIS dépendre du seul observateur. */
+  var targets = [].slice.call(root.querySelectorAll('.rv'));
+  function show(el){ el.classList.add('on'); }
+
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { show(e.target); io.unobserve(e.target); }
+      });
+    }, { root: document.documentElement, rootMargin:'0px 0px -10% 0px', threshold:0.15 });
+
+    targets.forEach(function(el){
+      var r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight && r.bottom > 0) show(el);
+      else io.observe(el);
+    });
+    window.setTimeout(function(){
+      targets.forEach(function(el){
+        if (!el.classList.contains('on')) {
+          var r = el.getBoundingClientRect();
+          if (r.top < window.innerHeight * 1.15) { show(el); io.unobserve(el); }
+        }
+      });
+    }, 1200);
+    window.setTimeout(function(){ targets.forEach(show); }, 2600);
+  } else {
+    targets.forEach(show);
+  }
+
+  /* repli ultime : si les animations gèlent, on force l'état final */
+  window.setTimeout(function(){
+    targets.forEach(function(el){ el.classList.add('forced'); });
+  }, 3400);
+
+  /* --- schémas qui se dessinent --- */
+  var anims = [].slice.call(root.querySelectorAll('[data-anim]'));
+  if (anims.length) {
+    if ('IntersectionObserver' in window) {
+      var io2 = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if (e.isIntersecting) {
+            e.target.classList.add('on');
+            window.setTimeout(function(){ e.target.classList.add('forced'); }, 2600);
+            io2.unobserve(e.target);
+          }
+        });
+      }, { root: document.documentElement, rootMargin:'0px 0px -10% 0px', threshold:0.25 });
+      anims.forEach(function(el){
+        var r = el.getBoundingClientRect();
+        if (r.top < window.innerHeight && r.bottom > 0) el.classList.add('on');
+        else io2.observe(el);
+      });
+    } else {
+      anims.forEach(function(el){ el.classList.add('on'); });
+    }
+  }
+
+  /* --- la démo produit : ne s'anime que si le rendu a vraiment lieu --- */
+  var screen = document.getElementById('ll-screen');
+  if (screen && !reduced) {
+    var played = false;
+    requestAnimationFrame(function(){
+      requestAnimationFrame(function(){ played = true; screen.classList.add('play'); });
+    });
+    window.setTimeout(function(){ if (!played) screen.classList.remove('play'); }, 600);
+  }
+
+  /* --- ancres, sans scrollIntoView --- */
+  [].slice.call(root.querySelectorAll('a[href^="#"]')).forEach(function(a){
+    a.addEventListener('click', function(ev){
+      var id = a.getAttribute('href');
+      if (!id || id === '#') return;
+      var el = root.querySelector(id);
+      if (!el) return;
+      ev.preventDefault();
+      var top = el.getBoundingClientRect().top + window.pageYOffset - 84;
+      window.scrollTo({ top: Math.max(top, 0), behavior: reduced ? 'auto' : 'smooth' });
+    });
+  });
+})();
+</script>
+
