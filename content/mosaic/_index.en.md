@@ -54,6 +54,7 @@ s1:
   chart_us: "Langlink"
   chart_axis_y: "Your performance"
   chart_plateau: "Stuck"
+  chart_wk: "Wk."
 
 s2:
   label: "02 — How it works"

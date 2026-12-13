@@ -52,6 +52,7 @@ s1:
   chart_us: "Langlink"
   chart_axis_y: "Ta performance"
   chart_plateau: "Palier"
+  chart_wk: "Sem."
 
 s2:
   label: "02 — Comment ça marche"
