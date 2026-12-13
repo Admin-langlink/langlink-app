@@ -3,6 +3,23 @@
    Extrait du guide, suffisant pour voir la homepage stylée
    ============================================================ */
 
+/* Polices locales (auto-hébergées, aucune requête vers Google) */
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/inter-var-latin.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/dmsans-var-latin.woff2') format('woff2');
+  font-weight: 100 1000;
+  font-style: normal;
+  font-display: swap;
+}
+
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 img { max-width: 100%; display: block; }
 a { text-decoration: none; color: inherit; }

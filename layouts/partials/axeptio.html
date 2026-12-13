@@ -1,0 +1,40 @@
+<script>
+window.axeptioSettings = {
+  clientId: "6b1ebd5abcded19ea9618c7f",
+  cookiesVersion: "fr-at-gpdr-13-12-2026",
+  googleConsentMode: {
+    default: {
+      analytics_storage: "denied",
+      ad_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied",
+      wait_for_update: 500
+    }
+  }
+};
+(function(d, s) {
+  var t = d.getElementsByTagName(s)[0], e = d.createElement(s);
+  e.async = true; e.src = "//static.axept.io/sdk.js";
+  t.parentNode.insertBefore(e, t);
+})(document, "script");
+</script>
+<script>
+function loadGoogleAnalytics() {
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.googletagmanager.com/gtag/js?id=G-HW62RLV6YR";
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  gtag("js", new Date());
+  gtag("config", "G-HW62RLV6YR");
+}
+void 0 === window._axcb && (window._axcb = []);
+window._axcb.push(function (axeptio) {
+  axeptio.on("cookies:complete", function (choices) {
+    if (choices.google_analytics) {
+      loadGoogleAnalytics();
+    }
+  });
+});
+</script>
