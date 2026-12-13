@@ -13,3 +13,17 @@
 {{ $css := resources.Get "css/main.css" | resources.Minify | resources.Fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}" />
 <link rel="icon" type="image/png" href="/images/favicon-temp.png" />
+
+{{/* CSS réservé aux accueils Mosaic français et anglais */}}
+{{ if and .IsSection (or (eq .RelPermalink "/mosaic/") (eq .RelPermalink "/en/mosaic/")) }}
+  {{ with resources.Get "css/landing-mosaic.css" }}
+    {{ $mosaicCSS := . | minify | fingerprint }}
+    <link
+      rel="stylesheet"
+      href="{{ $mosaicCSS.RelPermalink }}"
+      integrity="{{ $mosaicCSS.Data.Integrity }}"
+    >
+  {{ else }}
+    {{ warnf "CSS de la landing Mosaic introuvable." }}
+  {{ end }}
+{{ end }}

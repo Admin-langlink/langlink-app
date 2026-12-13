@@ -1,0 +1,38 @@
+{{ $isEn := eq .Language.Lang "en" }}
+
+<header class="mosaic-landing-nav">
+  <div class="mosaic-landing-nav__inner">
+
+    <a class="mosaic-landing-nav__brand" href="/">
+      LangLink
+    </a>
+
+    <nav
+      class="mosaic-landing-nav__links"
+      aria-label="{{ if $isEn }}Mosaic navigation{{ else }}Navigation Mosaic{{ end }}"
+    >
+      <a href="#ll-trajectoire">
+        {{ if $isEn }}Trajectory{{ else }}La trajectoire{{ end }}
+      </a>
+
+      <a href="#ll-roles">
+        {{ if $isEn }}Three roles{{ else }}Trois rôles{{ end }}
+      </a>
+
+      <a href="#ll-fresque">
+        {{ if $isEn }}The Fresco{{ else }}La Fresque{{ end }}
+      </a>
+
+      {{ range .Translations }}
+        <a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">
+          {{ if eq .Language.Lang "en" }}English{{ else }}Français{{ end }}
+        </a>
+      {{ end }}
+
+      <a class="mosaic-landing-nav__cta" href="#ll-rejoindre">
+        {{ if $isEn }}Join{{ else }}Rejoindre{{ end }}
+      </a>
+    </nav>
+
+  </div>
+</header>
