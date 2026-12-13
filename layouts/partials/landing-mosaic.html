@@ -116,25 +116,31 @@
         </div>
       </div>
 
-      <div class="chart rv" style="--i:3" data-anim="chart">
+            <div class="chart rv" style="--i:3" data-anim="chart">
         <svg viewBox="0 0 520 400" fill="none" role="img" aria-label="{{ $c.s1.title }}">
           <g stroke="#F2F2EF" stroke-width="1">
             <path d="M40 110H506M40 190H506M40 270H506"/>
             <path d="M156 30V350M272 30V350M388 30V350"/>
           </g>
           <path d="M40 350H506" stroke="#E5E5E1" stroke-width="1.4"/>
-          <path d="M40 150H506" stroke="#C9CAC4" stroke-width="1.5" stroke-dasharray="6 6"/>
-          <text class="svg-lab" x="42" y="141">{{ $c.s1.chart_ceiling }}</text>
-          <path d="M40 344C130 338 160 292 215 240C270 188 300 132 360 96C412 66 462 52 506 42L506 164C340 170 280 188 220 240C160 292 130 340 40 344Z" fill="#9AA2D8" opacity=".14"/>
-          <path class="draw d2" d="M40 344C130 340 160 292 220 240C280 188 340 170 506 164" stroke="#C9CAC4" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round"/>
-          <path class="draw d3" d="M40 344C130 338 160 292 215 240C270 188 300 132 360 96C412 66 462 52 506 42" stroke="#9AA2D8" stroke-width="2.8" stroke-linecap="round"/>
+          <text class="svg-lab" x="40" y="22">{{ $c.s1.chart_axis_y }}</text>
+          <text class="svg-lab" x="506" y="22" text-anchor="end">{{ $c.s1.chart_ceiling }}</text>
+          <text class="svg-lab" x="40" y="380">Sem. 1</text>
+          <text class="svg-lab" x="156" y="380" text-anchor="middle">Sem. 4</text>
+          <text class="svg-lab" x="272" y="380" text-anchor="middle">Sem. 8</text>
+          <text class="svg-lab" x="388" y="380" text-anchor="middle">Sem. 12</text>
+          <text class="svg-lab" x="506" y="380" text-anchor="end">Sem. 16</text>
+          <path d="M40 344C120 330 170 290 230 230C280 180 330 130 400 100C440 82 480 60 506 46L506 350L40 350Z" fill="#9AA2D8" opacity=".14"/>
+          <path class="draw d2" d="M40 330C100 300 150 250 200 220C240 196 280 184 330 182C390 180 450 178 506 178" stroke="#C9CAC4" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round"/>
+          <path class="draw d3" d="M40 344C120 330 170 290 230 230C280 180 330 130 400 100C440 82 480 60 506 46" stroke="#9AA2D8" stroke-width="2.8" stroke-linecap="round"/>
           <g class="fade" fill="#9AA2D8" stroke="#FBFAF7" stroke-width="2.5">
-            <circle cx="40" cy="344" r="4.5"/><circle cx="215" cy="240" r="4.5"/>
-            <circle cx="360" cy="96" r="4.5"/><circle cx="506" cy="42" r="4.5"/>
+            <circle cx="40" cy="344" r="4.5"/><circle cx="230" cy="230" r="4.5"/>
+            <circle cx="400" cy="100" r="4.5"/><circle cx="506" cy="46" r="4.5"/>
           </g>
           <g class="fade f2">
-            <circle cx="296" cy="150" r="7.5" fill="#FBFAF7" stroke="#9AA2D8" stroke-width="1.8"/>
-            <circle cx="296" cy="150" r="2.6" fill="#9AA2D8"/>
+            <circle cx="330" cy="182" r="7.5" fill="#FBFAF7" stroke="#C9CAC4" stroke-width="1.8"/>
+            <circle cx="330" cy="182" r="2.6" fill="#C9CAC4"/>
+            <text class="svg-lab" x="330" y="166" text-anchor="middle">{{ $c.s1.chart_plateau }}</text>
           </g>
         </svg>
         <div class="chart-legend">

@@ -49,9 +49,11 @@ s1:
   r3v: "a trajectory"
   turn_a: "Beyond a session,"
   turn_em: "a practice takes shape."
-  chart_ceiling: "ILLUSTRATION"
-  chart_them: "A session"
-  chart_us: "A trajectory"
+  chart_ceiling: "PROGRESS"
+  chart_them: "A language app"
+  chart_us: "Langlink"
+  chart_axis_y: "Your performance"
+  chart_plateau: "Stuck"
 
 s2:
   label: "02 — How it works"

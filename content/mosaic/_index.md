@@ -47,9 +47,11 @@ s1:
   r3v: "une trajectoire"
   turn_a: "Au-delà d’une session,"
   turn_em: "une pratique qui prend forme."
-  chart_ceiling: "ILLUSTRATION"
-  chart_them: "Une session"
-  chart_us: "Une trajectoire"
+  chart_ceiling: "PROGRESSION"
+  chart_them: "avec une autre application"
+  chart_us: "Langlink"
+  chart_axis_y: "Ta performance"
+  chart_plateau: "Palier"
 
 s2:
   label: "02 — Comment ça marche"
