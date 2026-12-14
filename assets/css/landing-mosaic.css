@@ -777,3 +777,9 @@
     gap: 32px;
   }
 }
+.ll-landing .mosaic-tally__open, .mosaic-tally__open{
+  display:inline-block; padding:12px 22px; border:0; border-radius:999px;
+  background:#22232A; color:#FBFAF7; font:600 15px/1 var(--ll-text, "Archivo", Arial, sans-serif);
+  cursor:pointer;
+}
+.mosaic-tally__open:focus-visible{ outline:2px solid #185FA5; outline-offset:3px }

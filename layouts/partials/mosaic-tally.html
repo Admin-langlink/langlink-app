@@ -1,22 +1,39 @@
 {{ $isEn := eq .Language.Lang "en" }}
+{{ $title := cond $isEn "Langlink Mosaic waiting list form" "Formulaire de liste d’attente Langlink Mosaic" }}
+{{ $label := cond $isEn "Show the form" "Afficher le formulaire" }}
 
-<div class="mosaic-tally">
-  <iframe
-    src="https://tally.so/embed/e5B75J?alignLeft=1&hideTitle=1&transparentBackground=1"
-    title="{{ if $isEn }}Langlink Mosaic waiting list form{{ else }}Formulaire de liste d’attente Langlink Mosaic{{ end }}"
-    loading="lazy"
-    width="100%"
-    height="700"
-    style="border: 0; display: block;"
-  ></iframe>
+<div class="mosaic-tally" data-tally-src="https://tally.so/embed/e5B75J?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1" data-tally-title="{{ $title }}">
+  <div class="mosaic-tally__frame">
+    <button type="button" class="mosaic-tally__open">{{ $label }}</button>
+  </div>
 
   <p>
     {{ if $isEn }}
-      If the form does not appear,
-      <a href="https://tally.so/r/e5B75J">open it on Tally</a>.
+      Or <a href="https://tally.so/r/e5B75J" target="_blank" rel="noopener">open it on Tally</a>.
     {{ else }}
-      Si le formulaire ne s’affiche pas,
-      <a href="https://tally.so/r/e5B75J">ouvre-le sur Tally</a>.
+      Ou <a href="https://tally.so/r/e5B75J" target="_blank" rel="noopener">ouvre-le sur Tally</a>.
     {{ end }}
   </p>
 </div>
+
+<script>
+(function () {
+  var roots = document.querySelectorAll(".mosaic-tally");
+  Array.prototype.forEach.call(roots, function (root) {
+    var frame = root.querySelector(".mosaic-tally__frame");
+    var button = root.querySelector(".mosaic-tally__open");
+    if (!frame || !button) return;
+    button.addEventListener("click", function () {
+      var iframe = document.createElement("iframe");
+      iframe.src = root.getAttribute("data-tally-src");
+      iframe.title = root.getAttribute("data-tally-title");
+      iframe.loading = "lazy";
+      iframe.width = "100%";
+      iframe.height = "700";
+      iframe.style.border = "0";
+      iframe.style.display = "block";
+      frame.replaceChildren(iframe);
+    });
+  });
+})();
+</script>
