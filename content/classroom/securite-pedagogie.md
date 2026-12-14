@@ -115,10 +115,10 @@ Oui. Aucune installation locale, aucun accès réseau particulier requis. Un nav
 L'enseignant peut exporter toutes les contributions de sa classe en CSV à tout moment. Les données ne sont jamais captives.
 
 **Y a-t-il un DPA (accord de traitement) signable ?**
-Oui, disponible sur demande avant tout déploiement. Contactez-nous à [contact@langlink.app](mailto:contact@langlink.app).
+Oui, disponible sur demande avant tout déploiement. Contactez-nous à [privacy.langlink@gmail.com](mailto:privacy.langlink@gmail.com).
 
 **Qui contacter en cas d'incident de sécurité ?**
-Écrivez à [contact@langlink.app](mailto:contact@langlink.app) — nous accusons réception sous 4h ouvrées. Tout incident est notifié à la CNIL dans les délais légaux (72h).
+Écrivez à [privacy.langlink@gmail.com](mailto:privacy.langlink@gmail.com) — nous accusons réception sous 4h ouvrées. Tout incident est notifié à la CNIL dans les délais légaux (72h).
 
 ---
 

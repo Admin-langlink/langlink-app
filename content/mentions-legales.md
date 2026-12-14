@@ -14,7 +14,7 @@ OVH
 
 ## Contact
 
-info@langlink.app
+privacy.langlink@gmail.com
 
 ## Propriété intellectuelle
 
