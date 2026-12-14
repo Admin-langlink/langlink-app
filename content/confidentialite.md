@@ -12,7 +12,7 @@ Le bandeau est fourni par Axeptio. Votre choix est conservé **6 mois maximum**,
 
 ## Formulaires
 
-Le formulaire de liste d'attente Mosaic est hébergé par **Tally** (Tally BV, Gand, Belgique). Le formulaire ne se charge qu'après votre clic sur « Afficher le formulaire ». À ce moment, votre navigateur le charge depuis les serveurs de Tally, ce qui transmet votre adresse IP et des informations techniques à Tally. 
+Le formulaire de liste d'attente Mosaic est hébergé par **Tally** (Tally BV, Gand, Belgique). Le formulaire ne se charge qu'après votre clic sur « Rejoindre Langlink ». À ce moment, votre navigateur le charge depuis les serveurs de Tally, ce qui transmet votre adresse IP et des informations techniques à Tally. 
 
 Les réponses que vous saisissez servent aux finalités suivantes :
 
