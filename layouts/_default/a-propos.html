@@ -1,0 +1,21 @@
+{{ define "main" }}
+
+  {{ partial "hero.html" . }}
+
+  <div class="section">
+    <div class="container about-content">
+      {{ .Content }}
+      {{ partial "accompagnements.html" . }}
+
+      {{ with .Params.envie_texte }}
+        <section class="about-next" aria-labelledby="about-next-title">
+          <h2 id="about-next-title">{{ $.Params.envie_titre | default "Envie d'aller plus loin ?" }}</h2>
+          {{ . | markdownify }}
+        </section>
+      {{ end }}
+    </div>
+  </div>
+
+  {{ partial "cta-band.html" . }}
+
+{{ end }}

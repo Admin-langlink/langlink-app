@@ -25,3 +25,17 @@
     {{ warnf "CSS de la landing Mosaic introuvable." }}
   {{ end }}
 {{ end }}
+
+{{/* Styles éditoriaux de la page À propos */}}
+{{ if eq .RelPermalink "/a-propos/" }}
+  {{ with resources.Get "css/about-editorial.css" }}
+    {{ $aboutCSS := . | minify | fingerprint }}
+    <link
+      rel="stylesheet"
+      href="{{ $aboutCSS.RelPermalink }}"
+      integrity="{{ $aboutCSS.Data.Integrity }}"
+    >
+  {{ else }}
+    {{ warnf "Styles de la page À propos introuvables." }}
+  {{ end }}
+{{ end }}
