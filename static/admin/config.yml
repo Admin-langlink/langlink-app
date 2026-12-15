@@ -45,6 +45,31 @@ collections:
           - { name: title, label: Titre }
           - { name: description, label: Description pour Google, required: false }
           - { name: body, label: Texte de la page, widget: richtext, required: false }
+          - { name: titre_accompagnements, label: "Titre de la section accompagnements", widget: string, required: false }
+          - { name: envie_titre, label: "Titre de l’appel à l’action", widget: string, required: false }
+          - { name: envie_texte, label: "Texte de l’appel à l’action (liens au format [texte](/url/))", widget: text, required: false }
+          - &accompagnements_field
+            name: accompagnements
+            label: Accompagnements
+            label_singular: Accompagnement
+            widget: list
+            required: false
+            summary: "{{title}}"
+            thumbnail: logo.src
+            fields:
+              - { name: title, label: Titre, widget: string }
+              - { name: texte, label: Texte, widget: text }
+              - { name: lien_url, label: "Adresse du lien", widget: string, required: false }
+              - { name: lien_texte, label: "Texte du lien", widget: string, required: false }
+              - name: logo
+                label: Logo
+                widget: object
+                required: false
+                fields:
+                  - { name: src, label: Image, widget: image, required: false }
+                  - { name: alt, label: Texte alternatif, widget: string, required: false }
+              - { name: position, label: "Disposition sur ordinateur", widget: select, options: [texte-gauche, logo-gauche], default: texte-gauche }
+              - { name: fond, label: "Fond", widget: select, options: [aucun, bleu-clair], default: aucun, required: false }
       - name: application
         label: Application
         file: content/application/index.md

@@ -1,0 +1,39 @@
+{{/* Accompagnements : liste « accompagnements » du front matter */}}
+{{ with .Params.accompagnements }}
+<div class="about-partners">
+  {{ with $.Params.titre_accompagnements }}<h2>{{ . }}</h2>{{ end }}
+
+  {{ range . }}
+    {{ $classes := "about-partner" }}
+    {{ if eq (.position | default "texte-gauche") "logo-gauche" }}
+      {{ $classes = printf "%s about-partner--logo-gauche" $classes }}
+    {{ else }}
+      {{ $classes = printf "%s about-partner--texte-gauche" $classes }}
+    {{ end }}
+    {{ if eq (.fond | default "aucun") "bleu-clair" }}
+      {{ $classes = printf "%s about-partner--bleu" $classes }}
+    {{ end }}
+    {{ $hasLogo := false }}
+    {{ with .logo }}{{ with .src }}{{ $hasLogo = true }}{{ end }}{{ end }}
+    {{ if not $hasLogo }}
+      {{ $classes = printf "%s about-partner--sans-logo" $classes }}
+    {{ end }}
+
+    <article class="{{ $classes }}">
+      <div class="about-partner__text">
+        <h3>{{ .title }}</h3>
+        {{ with .texte }}{{ . | markdownify }}{{ end }}
+        {{ if .lien_url }}
+          <p><a href="{{ .lien_url }}">{{ .lien_texte | default .lien_url }}</a></p>
+        {{ end }}
+      </div>
+
+      {{ if $hasLogo }}
+        <figure class="about-partner__logo">
+          <img src="{{ .logo.src }}" alt="{{ .logo.alt }}" loading="lazy">
+        </figure>
+      {{ end }}
+    </article>
+  {{ end }}
+</div>
+{{ end }}

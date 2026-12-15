@@ -1,0 +1,199 @@
+/* Page À propos : rythme éditorial inspiré de Mosaic */
+.about-content {
+  max-width: 1140px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Largeur confortable pour la lecture */
+.about-content p,
+.about-content ul,
+.about-content ol,
+.about-content blockquote {
+  max-width: 65ch;
+}
+
+.about-content p,
+.about-content ul,
+.about-content ol {
+  margin-bottom: 1.5rem;
+}
+
+.about-content li {
+  margin-bottom: 0.6rem;
+}
+
+/* Espace entre les grands sujets */
+.about-content > h2 {
+  margin: 112px 0 1.5rem;
+  padding: 0;
+  border: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+}
+
+.about-content > h2:first-child {
+  margin-top: 0;
+}
+
+.about-content > h3 {
+  margin: 2.5rem 0 0.75rem;
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  line-height: 1.3;
+}
+
+/* La mission ressort sur un fond bleu discret */
+.about-content blockquote {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  border-left: 4px solid #185FA5;
+  background: #EEF5FF;
+}
+
+/* Le vide sépare les sections plutôt qu'un trait */
+.about-content > hr {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .about-content > h2 {
+    margin-top: 64px;
+  }
+
+  .about-content > h2:first-child {
+    margin-top: 0;
+  }
+
+  .about-content blockquote {
+    padding: 1.25rem;
+  }
+}
+/* Accompagnements : bloc réutilisable (layouts/partials/accompagnements.html) */
+.about-partners {
+  margin-top: 112px;
+}
+
+.about-partner {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  align-items: center;
+  gap: 3rem;
+  padding: 3rem 2rem;
+}
+
+/* Logo à gauche : le texte passe à droite */
+.about-partner--logo-gauche {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+}
+
+.about-partner--logo-gauche .about-partner__text {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.about-partner--logo-gauche .about-partner__logo {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.about-partner--bleu {
+  background: #EEF5FF;
+}
+
+/* Sans logo : le texte occupe toute la largeur */
+.about-partner--sans-logo {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.about-partner--sans-logo .about-partner__text {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.about-partners .about-partner__text h3 {
+  margin: 0 0 1rem;
+  line-height: 1.3;
+}
+
+.about-partners .about-partner__text p {
+  margin: 0 0 1rem;
+  max-width: 65ch;
+}
+
+.about-partners .about-partner__text a {
+  color: #185FA5;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Cadre identique pour tous les logos */
+.about-partner__logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 280px;
+  height: 180px;
+  margin: 0 auto;
+  padding: 1rem;
+  background: #ffffff;
+}
+
+.about-partner__logo img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  margin: 0;
+  object-fit: contain;
+}
+
+@media (max-width: 720px) {
+  .about-partners {
+    margin-top: 64px;
+  }
+
+  .about-partner,
+  .about-partner--logo-gauche {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    padding: 2rem 1rem;
+  }
+
+  .about-partner--logo-gauche .about-partner__text,
+  .about-partner--logo-gauche .about-partner__logo {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
+.about-partners > h2 {
+  margin: 0 0 3rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+}
+/* Titres de section : mêmes gabarits que les H2 de la page */
+.about-partners > h2,
+.about-next > h2 {
+  margin: 0 0 3rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+}
+
+.about-next {
+  margin-top: 112px;
+}
+
+.about-next > h2 {
+  margin-bottom: 1.5rem;
+}
+
+.about-next ul {
+  padding-left: 1.25rem;
+}
+
+@media (max-width: 720px) {
+  .about-next {
+    margin-top: 64px;
+  }
+}
