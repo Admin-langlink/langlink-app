@@ -33,21 +33,6 @@ enableGitInfo    = false
     url        = "/ressources/"
     weight     = 30
 
-  [[menu.mosaic]]
-    name       = "Welcome"
-    url        = "/mosaic/welcome/"
-    weight     = 10
-
-  [[menu.mosaic]]
-    name       = "Communauté"
-    url        = "/mosaic/communaute/"
-    weight     = 20
-
-  [[menu.mosaic]]
-    name       = "Galerie"
-    url        = "/mosaic/galerie/"
-    weight     = 30
-
   [[menu.footer]]
     name       = "À propos"
     url        = "/a-propos/"
