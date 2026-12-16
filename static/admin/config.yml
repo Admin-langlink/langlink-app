@@ -135,36 +135,6 @@ collections:
           - { name: description, label: Description pour Google, required: false }
           - { name: body, label: Texte de la page, widget: richtext, required: false }
 
-  - name: mosaic
-    label: Mosaic
-    files:
-      - name: welcome
-        label: Commencez ici
-        file: content/mosaic/welcome.md
-        preview_path: /mosaic/welcome/
-        fields:
-          - { name: title, label: Titre }
-          - { name: subtitle, label: Sous-titre, required: false }
-          - { name: description, label: Description pour Google, required: false }
-          - { name: body, label: Texte de la page, widget: richtext, required: false }
-      - name: galerie
-        label: Galerie
-        file: content/mosaic/galerie.md
-        preview_path: /mosaic/galerie/
-        fields:
-          - { name: title, label: Titre }
-          - { name: subtitle, label: Sous-titre, required: false }
-          - { name: description, label: Description pour Google, required: false }
-          - { name: body, label: Texte de la page, widget: richtext, required: false }
-      - name: rejoindre
-        label: Rejoindre Mosaic
-        file: content/mosaic/rejoindre.md
-        preview_path: /mosaic/rejoindre/
-        fields:
-          - { name: title, label: Titre }
-          - { name: subtitle, label: Sous-titre, required: false }
-          - { name: description, label: Description pour Google, required: false }
-          - { name: body, label: Texte de la page, widget: richtext, required: false }
   - name: blog-articles
     label: "Blog — articles"
     label_singular: "Article"

@@ -12,30 +12,16 @@
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}" />
 <link rel="icon" type="image/png" href="/images/favicon-temp.png" />
 
-{{/* CSS réservé aux accueils Mosaic français et anglais */}}
-{{ if and .IsSection (or (eq .RelPermalink "/mosaic/") (eq .RelPermalink "/en/mosaic/")) }}
+{{/* Feuille de style selon l'univers : Mosaic ou pages générales */}}
+{{ if eq .Section "mosaic" }}
   {{ with resources.Get "css/landing-mosaic.css" }}
-    {{ $mosaicCSS := . | minify | fingerprint }}
-    <link
-      rel="stylesheet"
-      href="{{ $mosaicCSS.RelPermalink }}"
-      integrity="{{ $mosaicCSS.Data.Integrity }}"
-    >
-  {{ else }}
-    {{ warnf "CSS de la landing Mosaic introuvable." }}
+    {{ $css := . | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+  {{ end }}
+{{ else }}
+  {{ with resources.Get "css/about-editorial.css" }}
+    {{ $css := . | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
   {{ end }}
 {{ end }}
 
-{{/* Styles éditoriaux de la page À propos */}}
-{{ if eq .RelPermalink "/a-propos/" }}
-  {{ with resources.Get "css/about-editorial.css" }}
-    {{ $aboutCSS := . | minify | fingerprint }}
-    <link
-      rel="stylesheet"
-      href="{{ $aboutCSS.RelPermalink }}"
-      integrity="{{ $aboutCSS.Data.Integrity }}"
-    >
-  {{ else }}
-    {{ warnf "Styles de la page À propos introuvables." }}
-  {{ end }}
-{{ end }}
