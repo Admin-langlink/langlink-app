@@ -649,3 +649,15 @@ img[src*="/images/accompagnements/"] {
   height: auto;
   margin: 0 auto;
 }
+.blog-lang {
+  margin: 0.75rem 0 2rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.blog-lang__link {
+  font-size: 0.9rem;
+  color: var(--color-primary, #185FA5);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
