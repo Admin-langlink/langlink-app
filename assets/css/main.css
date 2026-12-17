@@ -438,6 +438,33 @@ button.btn {
     text-align:     center;
   }
 }
+.footer__social {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.footer__social a {
+  color: var(--color-text-muted, #6B6B7B);
+  opacity: 0.7;
+  transition: opacity var(--ease, 0.2s ease);
+}
+
+.footer__social a:hover,
+.footer__social a:focus-visible {
+  opacity: 1;
+}
+
+.footer__social svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
 
 /* 8. Page Application */
 .app-hero { background: linear-gradient(135deg, #EEF2FF 0%, #FDF2F8 100%); text-align: center; }
