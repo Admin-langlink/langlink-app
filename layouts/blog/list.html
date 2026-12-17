@@ -1,7 +1,8 @@
 {{ define "main" }}
 
 <div class="section">
-  <div class="container" style="max-width: 720px;">
+  <div class="container about-content">
+
 
     <h1>{{ .Title }}</h1>
 
@@ -10,13 +11,14 @@
     {{ end }}
 
     {{ with .Translations }}
-      <nav aria-label="{{ if eq $.Language.Lang "en" }}Available languages{{ else }}Langues disponibles{{ end }}">
+            <nav class="blog-lang" aria-label="{{ if eq $.Language.Lang "en" }}Available languages{{ else }}Langues disponibles{{ end }}">
         {{ range . }}
-          <a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">
+          <a class="blog-lang__link" href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">
             {{ .Language.LanguageName }}
           </a>
         {{ end }}
       </nav>
+
     {{ end }}
 
     <section>
